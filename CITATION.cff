@@ -15,7 +15,7 @@ keywords:
   - mitochondrial stress
   - cell-cell communication
 license: MIT
-repository-code: "PLEASE_FILL_GITHUB_URL"
+repository-code: "https://github.com/Zantiuan/mitoxyperilysis_ICH"
 doi: "PLEASE_FILL_ZENODO_DOI_AFTER_ARCHIVING"
 preferred-citation:
   type: article

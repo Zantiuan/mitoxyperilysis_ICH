@@ -2,45 +2,54 @@
 
 Short answer: **upload the code repository to BOTH**. GitHub makes the code browsable and versioned; Zenodo gives it a citable DOI, which is what journals and reviewers can reference. Zenodo can be linked to GitHub so each release is archived automatically.
 
+**Current status:** the repository has been created and populated at
+**https://github.com/Zantiuan/mitoxyperilysis_ICH** (branch `main`, initial commit `70125e3`).
+Only the Zenodo archiving step remains.
+
 ---
 
 ## 1. What in this manuscript needs a public deposit?
 
-Two places in the manuscript explicitly promise public code:
+Two places in the manuscript promise public code, and both have been filled with the real GitHub URL:
 
-- **Section 2.7 (Data and code availability):** "Analysis scripts are available at [REPOSITORY URL — to be provided]."
-- **Data availability statement:** "Analysis scripts are available at [REPOSITORY URL]."
+- **Section 2.7 (Data and code availability)** — points to the GitHub URL; Zenodo DOI placeholder retained.
+- **Data availability statement** — same.
 
-Both must be replaced with a real URL/DOI before submission. The data themselves are already public in GEO (GSE167593, GSE149317, GSE228222, GSE266602, GSE288102, GSE290311) and do **not** need to be re-deposited. Only the analysis code, gene sets, and figure-export scripts require a repository. This folder (`repo_for_github/`) is exactly that deposit — 6.3 MB, no large data.
+The data themselves are already public in GEO (GSE167593, GSE149317, GSE228222, GSE266602, GSE288102, GSE290311) and do **not** need to be re-deposited. Only the analysis code, gene sets, and figure-export scripts require a repository. This folder is exactly that deposit — 6.3 MB, no large data.
 
-## 2. Recommended workflow (GitHub + Zenodo)
+---
 
-1. **Create a GitHub repository** (public), e.g. `ich-mitoxyperilysis`. Keep it simple; do not initialize with extra files that would conflict.
-2. **Push this folder's contents** to the repo root:
-   ```
-   git init
-   git add .
-   git commit -m "Initial release: ICH mitoxyperilysis analysis code and figures"
-   git branch -M main
-   git remote add origin https://github.com/<USER>/<REPO>.git
-   git push -u origin main
-   ```
-3. **Archive on Zenodo:**
-   - Go to https://zenodo.org → log in (GitHub login works).
-   - "New upload" → *GitHub* → select the repository → Zenodo will archive the current release.
-   - Fill metadata: title, authors, description, license (MIT), keywords. Zenodo reads `CITATION.cff` automatically if present.
-   - Publish → Zenodo issues a DOI like `10.5281/zenodo.XXXXXXX`.
-   - Add the Zenodo badge/DOI to the GitHub README (Zenodo gives you the markdown snippet).
-4. (Optional but recommended) Enable automatic archiving on each GitHub **release/tag** via the Zenodo GitHub app, so future versions get their own DOIs.
+## 2. Zenodo archiving — remaining steps
 
-## 3. Then update the manuscript
+1. Go to **https://zenodo.org** and log in (a GitHub login works).
+2. **New upload → GitHub** → authorize Zenodo's GitHub app if prompted → select repository **`Zantiuan/mitoxyperilysis_ICH`** → Zenodo archives the current `main` release.
+3. Fill metadata: title, authors, description, license (MIT), keywords. Zenodo reads `CITATION.cff` automatically if present.
+4. **Publish** → Zenodo issues a DOI like `10.5281/zenodo.XXXXXXX`.
+5. Add the Zenodo DOI badge to the GitHub README (Zenodo supplies the markdown snippet) and commit that change.
+6. (Recommended) Enable automatic archiving on each GitHub **release/tag** through the Zenodo GitHub app, so future versions get their own DOIs.
 
-Replace the two placeholders in `docs/manuscript_IBRO_draft.md` with the GitHub URL **and/or** the Zenodo DOI. Suggested wording:
+The initial `git init / commit / push` step is already done. For reference, the command that was used:
 
-- Section 2.7: "Analysis scripts are available at https://github.com/<USER>/<REPO> (archived at https://doi.org/10.5281/zenodo.XXXXXXX)."
+```
+git init -b main
+git add -A
+git commit -m "Initial release: mitoxyperilysis ICH analysis code, gene sets and figures"
+git remote add origin https://github.com/Zantiuan/mitoxyperilysis_ICH.git
+git push -u origin main
+```
+
+---
+
+## 3. Then update the manuscript and metadata
+
+Once Zenodo issues the DOI, replace the two `[ZENODO DOI — to be inserted]` placeholders in `docs/manuscript_IBRO_draft.md` (Section 2.7 and Data availability statement) and set the `doi` field in `CITATION.cff`. Suggested final wording:
+
+- Section 2.7: "...available at https://github.com/Zantiuan/mitoxyperilysis_ICH, archived at https://doi.org/10.5281/zenodo.XXXXXXX."
 - Data availability statement: same URL/DOI.
 
-Finally, fill `CITATION.cff` (authors, real repository URL, Zenodo DOI) and remove the placeholder strings.
+No DOI is invented here — insert only the real value issued by Zenodo.
+
+---
 
 ## 4. What NOT to upload
 
@@ -48,6 +57,8 @@ Finally, fill `CITATION.cff` (authors, real repository URL, Zenodo DOI) and remo
 - Any `*.rds`, `*.gz`, `*.tar` objects.
 - OpenGWAS tokens or `.Renviron` — excluded by `.gitignore`. Keep credentials private.
 
+---
+
 ## 5. Author information still required in the manuscript
 
-Independent of the repository, the manuscript still needs a title page with corresponding-author email/address, CRediT contributions, and acknowledgements/funding. These are author-supplied and cannot be inferred from the analysis.
+Independent of the repository, the manuscript still needs a title page with corresponding-author email/address, CRediT contributions, and acknowledgements/funding. These are author-supplied and cannot be inferred from the analysis. The `CITATION.cff` author fields likewise need the real author names before the Zenodo archive is published.
