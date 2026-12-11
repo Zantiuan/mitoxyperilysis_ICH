@@ -3,9 +3,10 @@ message: "If you use this software, please cite the associated manuscript and th
 title: "Mitoxyperilysis scoring in murine intracerebral hemorrhage: analysis code and figures"
 type: software
 authors:
-  - family-names: "Please add"
-    given-names: "Author"
-    affiliation: "Please add institution"
+  - family-names: "Zou"
+    given-names: "Yongjie"
+    affiliation: "No. 908th Hospital of Chinese PLA Joint Logistic Support Force"
+    orcid: "https://orcid.org/0000-0002-3980-3500"
 version: 0.1.0
 date-released: 2026-12-11
 keywords:
@@ -24,5 +25,7 @@ preferred-citation:
   year: 2026
   status: submitted
   authors:
-    - family-names: "Please add"
-      given-names: "Author"
+    - family-names: "Zou"
+      given-names: "Yongjie"
+      affiliation: "No. 908th Hospital of Chinese PLA Joint Logistic Support Force"
+      orcid: "https://orcid.org/0000-0002-3980-3500"
