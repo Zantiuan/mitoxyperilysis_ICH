@@ -1,0 +1,613 @@
+gse	sample_index	gsm	title	characteristics	source	organism	n_samples	platform	status
+GSE288102	1	GSM8758999	Sham_1	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	2	GSM8759000	Sham_2	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	3	GSM8759001	Sham_3	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	4	GSM8759002	Intracerebral hemorrhage_1	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	5	GSM8759003	Intracerebral hemorrhage_2	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	6	GSM8759004	Intracerebral hemorrhage_3	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	7	GSM8759005	Edaravone dexborneol_1	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	8	GSM8759006	Edaravone dexborneol_2	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE288102	9	GSM8759007	Edaravone dexborneol_3	tissue: Striatal tissue	Striatal tissue	Rattus norvegicus	9	25947	OK
+GSE266602	1	GSM8252306	microglia,ABX_ICH,Day3_1	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	2	GSM8252307	microglia,ABX_ICH,Day3_2	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	3	GSM8252308	microglia,ABX_ICH,Day3_3	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	4	GSM8252309	microglia,ABX_ICH,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	5	GSM8252310	microglia,ABX_ICH,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	6	GSM8252311	microglia,ABX_ICH,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	7	GSM8252312	microglia,ABX_Sham,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	8	GSM8252313	microglia,ABX_Sham,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	9	GSM8252314	microglia,ABX_Sham,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	10	GSM8252315	microglia,GF_ICH,Day3_1	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	11	GSM8252316	microglia,GF_ICH,Day3_2	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	12	GSM8252317	microglia,GF_ICH,Day3_3	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	13	GSM8252318	microglia,GF_ICH,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	14	GSM8252319	microglia,GF_ICH,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	15	GSM8252320	microglia,GF_ICH,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	16	GSM8252321	microglia,GF_Sham,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	17	GSM8252322	microglia,GF_Sham,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	18	GSM8252323	microglia,GF_Sham,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	19	GSM8252324	microglia,SPF_ICH,Day3_1	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	20	GSM8252325	microglia,SPF_ICH,Day3_2	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	21	GSM8252326	microglia,SPF_ICH,Day3_3	time: Day3	brain	Mus musculus	27	24247	OK
+GSE266602	22	GSM8252327	microglia,SPF_ICH,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	23	GSM8252328	microglia,SPF_ICH,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	24	GSM8252329	microglia,SPF_ICH,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	25	GSM8252330	microglia,SPF_Sham,Day7_1	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	26	GSM8252331	microglia,SPF_Sham,Day7_2	time: Day7	brain	Mus musculus	27	24247	OK
+GSE266602	27	GSM8252332	microglia,SPF_Sham,Day7_3	time: Day7	brain	Mus musculus	27	24247	OK
+GSE149317	1	GSM4497322	Brain, Cont13_1	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	2	GSM4497323	Brain, Cont13_2	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	3	GSM4497324	Brain, Cont13_3	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	4	GSM4497325	Brain, Cont21_1	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	5	GSM4497326	Brain, Cont21_2	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	6	GSM4497327	Brain, Cont21_3	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	7	GSM4497328	Brain, Ipsi13_1	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	8	GSM4497329	Brain, Ipsi13_2	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	9	GSM4497330	Brain, Ipsi13_3	age: 13-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	10	GSM4497331	Brain, Ipsi21_1	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	11	GSM4497332	Brain, Ipsi21_2	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE149317	12	GSM4497333	Brain, Ipsi21_3	age: 21-month	brain	Rattus norvegicus	12	24688	OK
+GSE290311	1	GSM8810303	experimental group M_1	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	2	GSM8810304	experimental group M_2	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	3	GSM8810305	experimental group M_3	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	4	GSM8810306	intervention group P_1	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	5	GSM8810307	intervention group P_2	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	6	GSM8810308	intervention group P_3	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	7	GSM8810309	control group C_1.	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	8	GSM8810310	control group C_2.	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE290311	9	GSM8810311	control group C_3.	tissue: Brain	Brain	Mus musculus	9	24247	OK
+GSE228222	1	GSM7117322	brain, wild type, sham1	treatment: 72 hours after control treament	Brain	Mus musculus	9	24247	OK
+GSE228222	2	GSM7117323	brain, wild type, sham2	treatment: 72 hours after control treament	Brain	Mus musculus	9	24247	OK
+GSE228222	3	GSM7117324	brain, wild type, sham3	treatment: 72 hours after control treament	Brain	Mus musculus	9	24247	OK
+GSE228222	4	GSM7117325	brain, wild type, ICH1	treatment: 72 hours after ICH	Brain	Mus musculus	9	24247	OK
+GSE228222	5	GSM7117326	brain, wild type, ICH2	treatment: 72 hours after ICH	Brain	Mus musculus	9	24247	OK
+GSE228222	6	GSM7117327	brain, wild type, ICH3	treatment: 72 hours after ICH	Brain	Mus musculus	9	24247	OK
+GSE228222	7	GSM7117328	brain, wild type, ICH+PTE1	treatment: 72 hours after ICH+PTE treatment	Brain	Mus musculus	9	24247	OK
+GSE228222	8	GSM7117329	brain, wild type, ICH+PTE2	treatment: 72 hours after ICH+PTE treatment	Brain	Mus musculus	9	24247	OK
+GSE228222	9	GSM7117330	brain, wild type, ICH+PTE3	treatment: 72 hours after ICH+PTE treatment	Brain	Mus musculus	9	24247	OK
+GSE162526	1	GSM4953888	BV2_KD_C1	treatment: Scrambled control of PU.1 knock-down	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	2	GSM4953889	BV2_KD_C2	treatment: Scrambled control of PU.1 knock-down	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	3	GSM4953890	BV2_KD_C3	treatment: Scrambled control of PU.1 knock-down	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	4	GSM4953891	BV2_KD_S1	treatment: Knock-down of PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	5	GSM4953892	BV2_KD_S2	treatment: Knock-down of PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	6	GSM4953893	BV2_KD_S3	treatment: Knock-down of PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	7	GSM4953894	BV2_OE_C1	treatment: Empty frame control of mouse PU.1 overexpression	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	8	GSM4953895	BV2_OE_C2	treatment: Empty frame control of mouse PU.1 overexpression	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	9	GSM4953896	BV2_OE_C3	treatment: Empty frame control of mouse PU.1 overexpression	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	10	GSM4953897	BV2_OE_S1	treatment: Overexpression of mouse PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	11	GSM4953898	BV2_OE_S2	treatment: Overexpression of mouse PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE162526	12	GSM4953899	BV2_OE_S3	treatment: Overexpression of mouse PU.1	BV2 cells	Mus musculus	12	17021	OK
+GSE163256	1	GSM4975765	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 1 of study - replicate 1	gene_count: 11894	hematoma	Homo sapiens	399	18573	OK
+GSE163256	2	GSM4975766	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 1 of study - replicate 2	gene_count: 10301	hematoma	Homo sapiens	399	18573	OK
+GSE163256	3	GSM4975767	CD14+ monos/macs from blood of ICH patient number 2375 on day 2 of study - replicate 1	gene_count: 11965	blood	Homo sapiens	399	18573	OK
+GSE163256	4	GSM4975768	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 2 of study - replicate 1	gene_count: 11176	hematoma	Homo sapiens	399	18573	OK
+GSE163256	5	GSM4975769	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 2 of study - replicate 2	gene_count: 12880	hematoma	Homo sapiens	399	18573	OK
+GSE163256	6	GSM4975770	CD14+ monos/macs from blood of ICH patient number 2375 on day 3 of study - replicate 1	gene_count: 11936	blood	Homo sapiens	399	18573	OK
+GSE163256	7	GSM4975771	CD14+ monos/macs from blood of ICH patient number 2375 on day 3 of study - replicate 2	gene_count: 12006	blood	Homo sapiens	399	18573	OK
+GSE163256	8	GSM4975772	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 3 of study - replicate 1	gene_count: 11713	hematoma	Homo sapiens	399	18573	OK
+GSE163256	9	GSM4975773	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 3 of study - replicate 2	gene_count: 13384	hematoma	Homo sapiens	399	18573	OK
+GSE163256	10	GSM4975774	CD14+ monos/macs from blood of ICH patient number 2375 on day 4 of study - replicate 1	gene_count: 11418	blood	Homo sapiens	399	18573	OK
+GSE163256	11	GSM4975775	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 4 of study - replicate 1	gene_count: 12596	hematoma	Homo sapiens	399	18573	OK
+GSE163256	12	GSM4975776	CD14+ monos/macs from hematoma of ICH patient number 2375 on day 4 of study - replicate 2	gene_count: 13128	hematoma	Homo sapiens	399	18573	OK
+GSE163256	13	GSM4975777	CD14+ monos/macs from blood of ICH patient number 2375 on day 5 of study - replicate 1	gene_count: 11906	blood	Homo sapiens	399	18573	OK
+GSE163256	14	GSM4975778	CD14+ monos/macs from blood of ICH patient number 2480 on day 3 of study - replicate 1	gene_count: 11617	blood	Homo sapiens	399	18573	OK
+GSE163256	15	GSM4975779	CD14+ monos/macs from blood of ICH patient number 2480 on day 3 of study - replicate 2	gene_count: 12212	blood	Homo sapiens	399	18573	OK
+GSE163256	16	GSM4975780	CD14+ monos/macs from hematoma of ICH patient number 2480 on day 3 of study - replicate 1	gene_count: 11698	hematoma	Homo sapiens	399	18573	OK
+GSE163256	17	GSM4975781	CD14+ monos/macs from hematoma of ICH patient number 2480 on day 3 of study - replicate 2	gene_count: 11523	hematoma	Homo sapiens	399	18573	OK
+GSE163256	18	GSM4975782	CD14+ monos/macs from hematoma of ICH patient number 2480 on day 4 of study - replicate 1	gene_count: 11405	hematoma	Homo sapiens	399	18573	OK
+GSE163256	19	GSM4975783	CD14+ monos/macs from hematoma of ICH patient number 2480 on day 4 of study - replicate 2	gene_count: 12134	hematoma	Homo sapiens	399	18573	OK
+GSE163256	20	GSM4975784	CD14+ monos/macs from blood of ICH patient number 2480 on day 5 of study - replicate 1	gene_count: 11104	blood	Homo sapiens	399	18573	OK
+GSE163256	21	GSM4975785	CD14+ monos/macs from blood of ICH patient number 2480 on day 6 of study - replicate 1	gene_count: 11631	blood	Homo sapiens	399	18573	OK
+GSE163256	22	GSM4975786	CD14+ monos/macs from hematoma of ICH patient number 2480 on day 6 of study - replicate 1	gene_count: 10073	hematoma	Homo sapiens	399	18573	OK
+GSE163256	23	GSM4975787	CD14+ monos/macs from blood of ICH patient number 2132 on day 1 of study - replicate 1	gene_count: 12653	blood	Homo sapiens	399	18573	OK
+GSE163256	24	GSM4975788	CD14+ monos/macs from hematoma of ICH patient number 2132 on day 1 of study - replicate 1	gene_count: 12703	hematoma	Homo sapiens	399	18573	OK
+GSE163256	25	GSM4975789	CD14+ monos/macs from hematoma of ICH patient number 2132 on day 1 of study - replicate 2	gene_count: 12721	hematoma	Homo sapiens	399	18573	OK
+GSE163256	26	GSM4975790	CD14+ monos/macs from blood of ICH patient number 2132 on day 2 of study - replicate 1	gene_count: 12300	blood	Homo sapiens	399	18573	OK
+GSE163256	27	GSM4975791	CD14+ monos/macs from blood of ICH patient number 2132 on day 3 of study - replicate 1	gene_count: 12597	blood	Homo sapiens	399	18573	OK
+GSE163256	28	GSM4975792	CD14+ monos/macs from blood of ICH patient number 2132 on day 3 of study - replicate 2	gene_count: 12589	blood	Homo sapiens	399	18573	OK
+GSE163256	29	GSM4975793	CD14+ monos/macs from hematoma of ICH patient number 2132 on day 3 of study - replicate 1	gene_count: 11119	hematoma	Homo sapiens	399	18573	OK
+GSE163256	30	GSM4975794	CD14+ monos/macs from blood of ICH patient number 2132 on day 4 of study - replicate 1	gene_count: 12797	blood	Homo sapiens	399	18573	OK
+GSE163256	31	GSM4975795	CD14+ monos/macs from blood of ICH patient number 2132 on day 5 of study - replicate 1	gene_count: 12326	blood	Homo sapiens	399	18573	OK
+GSE163256	32	GSM4975796	CD14+ monos/macs from blood of ICH patient number 2046 on day 1 of study - replicate 1	gene_count: 12805	blood	Homo sapiens	399	18573	OK
+GSE163256	33	GSM4975797	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 1 of study - replicate 1	gene_count: 11411	hematoma	Homo sapiens	399	18573	OK
+GSE163256	34	GSM4975798	CD14+ monos/macs from blood of ICH patient number 2046 on day 2 of study - replicate 1	gene_count: 11583	blood	Homo sapiens	399	18573	OK
+GSE163256	35	GSM4975799	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 2 of study - replicate 1	gene_count: 12427	hematoma	Homo sapiens	399	18573	OK
+GSE163256	36	GSM4975800	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 2 of study - replicate 2	gene_count: 13294	hematoma	Homo sapiens	399	18573	OK
+GSE163256	37	GSM4975801	CD14+ monos/macs from blood of ICH patient number 2046 on day 3 of study - replicate 1	gene_count: 12846	blood	Homo sapiens	399	18573	OK
+GSE163256	38	GSM4975802	CD14+ monos/macs from blood of ICH patient number 2046 on day 3 of study - replicate 2	gene_count: 13162	blood	Homo sapiens	399	18573	OK
+GSE163256	39	GSM4975803	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 3 of study - replicate 1	gene_count: 12566	hematoma	Homo sapiens	399	18573	OK
+GSE163256	40	GSM4975804	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 4 of study - replicate 1	gene_count: 12248	hematoma	Homo sapiens	399	18573	OK
+GSE163256	41	GSM4975805	CD14+ monos/macs from hematoma of ICH patient number 2046 on day 4 of study - replicate 2	gene_count: 13098	hematoma	Homo sapiens	399	18573	OK
+GSE163256	42	GSM4975806	CD14+ monos/macs from blood of ICH patient number 2379 on day 1 of study - replicate 1	gene_count: 12606	blood	Homo sapiens	399	18573	OK
+GSE163256	43	GSM4975807	CD14+ monos/macs from blood of ICH patient number 2379 on day 2 of study - replicate 1	gene_count: 12735	blood	Homo sapiens	399	18573	OK
+GSE163256	44	GSM4975808	CD14+ monos/macs from hematoma of ICH patient number 2379 on day 2 of study - replicate 1	gene_count: 11716	hematoma	Homo sapiens	399	18573	OK
+GSE163256	45	GSM4975809	CD14+ monos/macs from blood of ICH patient number 2379 on day 3 of study - replicate 1	gene_count: 12620	blood	Homo sapiens	399	18573	OK
+GSE163256	46	GSM4975810	CD14+ monos/macs from blood of ICH patient number 2379 on day 3 of study - replicate 2	gene_count: 12660	blood	Homo sapiens	399	18573	OK
+GSE163256	47	GSM4975811	CD14+ monos/macs from blood of ICH patient number 2379 on day 4 of study - replicate 1	gene_count: 12651	blood	Homo sapiens	399	18573	OK
+GSE163256	48	GSM4975812	CD14+ monos/macs from hematoma of ICH patient number 2379 on day 4 of study - replicate 1	gene_count: 12154	hematoma	Homo sapiens	399	18573	OK
+GSE163256	49	GSM4975813	CD14+ monos/macs from hematoma of ICH patient number 2379 on day 4 of study - replicate 2	gene_count: 12242	hematoma	Homo sapiens	399	18573	OK
+GSE163256	50	GSM4975814	CD14+ monos/macs from blood of ICH patient number 2379 on day 5 of study - replicate 1	gene_count: 12526	blood	Homo sapiens	399	18573	OK
+GSE163256	51	GSM4975815	CD14+ monos/macs from hematoma of ICH patient number 2379 on day 5 of study - replicate 1	gene_count: 11824	hematoma	Homo sapiens	399	18573	OK
+GSE163256	52	GSM4975816	CD14+ monos/macs from hematoma of ICH patient number 2379 on day 5 of study - replicate 2	gene_count: 11798	hematoma	Homo sapiens	399	18573	OK
+GSE163256	53	GSM4975817	CD14+ monos/macs from blood of ICH patient number 2145 on day 3 of study - replicate 1	gene_count: 12007	blood	Homo sapiens	399	18573	OK
+GSE163256	54	GSM4975818	CD14+ monos/macs from blood of ICH patient number 2145 on day 3 of study - replicate 2	gene_count: 12554	blood	Homo sapiens	399	18573	OK
+GSE163256	55	GSM4975819	CD14+ monos/macs from hematoma of ICH patient number 2145 on day 3 of study - replicate 1	gene_count: 10880	hematoma	Homo sapiens	399	18573	OK
+GSE163256	56	GSM4975820	CD14+ monos/macs from hematoma of ICH patient number 2145 on day 3 of study - replicate 2	gene_count: 11987	hematoma	Homo sapiens	399	18573	OK
+GSE163256	57	GSM4975821	CD14+ monos/macs from blood of ICH patient number 2145 on day 4 of study - replicate 1	gene_count: 12605	blood	Homo sapiens	399	18573	OK
+GSE163256	58	GSM4975822	CD14+ monos/macs from blood of ICH patient number 2145 on day 4 of study - replicate 2	gene_count: 12465	blood	Homo sapiens	399	18573	OK
+GSE163256	59	GSM4975823	CD14+ monos/macs from hematoma of ICH patient number 2145 on day 4 of study - replicate 1	gene_count: 11119	hematoma	Homo sapiens	399	18573	OK
+GSE163256	60	GSM4975824	CD14+ monos/macs from hematoma of ICH patient number 2145 on day 4 of study - replicate 2	gene_count: 11596	hematoma	Homo sapiens	399	18573	OK
+GSE163256	61	GSM4975825	CD14+ monos/macs from blood of ICH patient number 2449 on day 1 of study - replicate 2	gene_count: 11941	blood	Homo sapiens	399	18573	OK
+GSE163256	62	GSM4975826	CD14+ monos/macs from blood of ICH patient number 2449 on day 2 of study - replicate 1	gene_count: 11865	blood	Homo sapiens	399	18573	OK
+GSE163256	63	GSM4975827	CD14+ monos/macs from blood of ICH patient number 2449 on day 2 of study - replicate 2	gene_count: 12019	blood	Homo sapiens	399	18573	OK
+GSE163256	64	GSM4975828	CD14+ monos/macs from hematoma of ICH patient number 2449 on day 2 of study - replicate 1	gene_count: 11595	hematoma	Homo sapiens	399	18573	OK
+GSE163256	65	GSM4975829	CD14+ monos/macs from hematoma of ICH patient number 2449 on day 2 of study - replicate 2	gene_count: 11887	hematoma	Homo sapiens	399	18573	OK
+GSE163256	66	GSM4975830	CD14+ monos/macs from blood of ICH patient number 2449 on day 3 of study - replicate 1	gene_count: 12263	blood	Homo sapiens	399	18573	OK
+GSE163256	67	GSM4975831	CD14+ monos/macs from blood of ICH patient number 2449 on day 4 of study - replicate 1	gene_count: 12094	blood	Homo sapiens	399	18573	OK
+GSE163256	68	GSM4975832	CD14+ monos/macs from blood of ICH patient number 2449 on day 5 of study - replicate 1	gene_count: 12966	blood	Homo sapiens	399	18573	OK
+GSE163256	69	GSM4975833	CD14+ monos/macs from blood of ICH patient number 2184 on day 1 of study - replicate 2	gene_count: 12832	blood	Homo sapiens	399	18573	OK
+GSE163256	70	GSM4975834	CD14+ monos/macs from hematoma of ICH patient number 2184 on day 1 of study - replicate 1	gene_count: 10170	hematoma	Homo sapiens	399	18573	OK
+GSE163256	71	GSM4975835	CD14+ monos/macs from blood of ICH patient number 2184 on day 2 of study - replicate 1	gene_count: 12755	blood	Homo sapiens	399	18573	OK
+GSE163256	72	GSM4975836	CD14+ monos/macs from hematoma of ICH patient number 2184 on day 3 of study - replicate 1	gene_count: 10970	hematoma	Homo sapiens	399	18573	OK
+GSE163256	73	GSM4975837	CD14+ monos/macs from hematoma of ICH patient number 2184 on day 4 of study - replicate 1	gene_count: 11579	hematoma	Homo sapiens	399	18573	OK
+GSE163256	74	GSM4975838	CD14+ monos/macs from hematoma of ICH patient number 2184 on day 4 of study - replicate 2	gene_count: 12485	hematoma	Homo sapiens	399	18573	OK
+GSE163256	75	GSM4975839	CD14+ monos/macs from blood of ICH patient number 2184 on day 5 of study - replicate 1	gene_count: 12808	blood	Homo sapiens	399	18573	OK
+GSE163256	76	GSM4975840	CD14+ monos/macs from blood of ICH patient number 2457 on day 1 of study - replicate 1	gene_count: 12136	blood	Homo sapiens	399	18573	OK
+GSE163256	77	GSM4975841	CD14+ monos/macs from hematoma of ICH patient number 2457 on day 2 of study - replicate 1	gene_count: 11832	hematoma	Homo sapiens	399	18573	OK
+GSE163256	78	GSM4975842	CD14+ monos/macs from blood of ICH patient number 2457 on day 3 of study - replicate 1	gene_count: 12061	blood	Homo sapiens	399	18573	OK
+GSE163256	79	GSM4975843	CD14+ monos/macs from hematoma of ICH patient number 2457 on day 3 of study - replicate 1	gene_count: 12480	hematoma	Homo sapiens	399	18573	OK
+GSE163256	80	GSM4975844	CD14+ monos/macs from hematoma of ICH patient number 2457 on day 3 of study - replicate 2	gene_count: 12165	hematoma	Homo sapiens	399	18573	OK
+GSE163256	81	GSM4975845	CD14+ monos/macs from blood of ICH patient number 2457 on day 4 of study - replicate 1	gene_count: 12052	blood	Homo sapiens	399	18573	OK
+GSE163256	82	GSM4975846	CD14+ monos/macs from blood of ICH patient number 2457 on day 5 of study - replicate 1	gene_count: 12150	blood	Homo sapiens	399	18573	OK
+GSE163256	83	GSM4975847	CD14+ monos/macs from blood of ICH patient number 2026 on day 1 of study - replicate 1	gene_count: 12706	blood	Homo sapiens	399	18573	OK
+GSE163256	84	GSM4975848	CD14+ monos/macs from blood of ICH patient number 2026 on day 2 of study - replicate 1	gene_count: 12636	blood	Homo sapiens	399	18573	OK
+GSE163256	85	GSM4975849	CD14+ monos/macs from blood of ICH patient number 2026 on day 2 of study - replicate 2	gene_count: 14020	blood	Homo sapiens	399	18573	OK
+GSE163256	86	GSM4975850	CD14+ monos/macs from hematoma of ICH patient number 2026 on day 2 of study - replicate 1	gene_count: 12369	hematoma	Homo sapiens	399	18573	OK
+GSE163256	87	GSM4975851	CD14+ monos/macs from hematoma of ICH patient number 2026 on day 2 of study - replicate 2	gene_count: 12504	hematoma	Homo sapiens	399	18573	OK
+GSE163256	88	GSM4975852	CD14+ monos/macs from blood of ICH patient number 2026 on day 3 of study - replicate 1	gene_count: 13597	blood	Homo sapiens	399	18573	OK
+GSE163256	89	GSM4975853	CD14+ monos/macs from hematoma of ICH patient number 2026 on day 3 of study - replicate 1	gene_count: 10690	hematoma	Homo sapiens	399	18573	OK
+GSE163256	90	GSM4975854	CD14+ monos/macs from blood of ICH patient number 2026 on day 4 of study - replicate 1	gene_count: 12370	blood	Homo sapiens	399	18573	OK
+GSE163256	91	GSM4975855	CD14+ monos/macs from hematoma of ICH patient number 2026 on day 4 of study - replicate 1	gene_count: 11938	hematoma	Homo sapiens	399	18573	OK
+GSE163256	92	GSM4975856	CD14+ monos/macs from hematoma of ICH patient number 2026 on day 4 of study - replicate 2	gene_count: 12207	hematoma	Homo sapiens	399	18573	OK
+GSE163256	93	GSM4975857	CD14+ monos/macs from blood of ICH patient number 2026 on day 5 of study - replicate 1	gene_count: 12599	blood	Homo sapiens	399	18573	OK
+GSE163256	94	GSM4975858	CD14+ monos/macs from blood of ICH patient number 2026 on day 5 of study - replicate 2	gene_count: 14039	blood	Homo sapiens	399	18573	OK
+GSE163256	95	GSM4975859	CD14+ monos/macs from blood of ICH patient number 2331 on day 1 of study - replicate 1	gene_count: 12375	blood	Homo sapiens	399	18573	OK
+GSE163256	96	GSM4975860	CD14+ monos/macs from hematoma of ICH patient number 2331 on day 1 of study - replicate 1	gene_count: 10323	hematoma	Homo sapiens	399	18573	OK
+GSE163256	97	GSM4975861	CD14+ monos/macs from blood of ICH patient number 2331 on day 2 of study - replicate 1	gene_count: 11864	blood	Homo sapiens	399	18573	OK
+GSE163256	98	GSM4975862	CD14+ monos/macs from hematoma of ICH patient number 2331 on day 2 of study - replicate 1	gene_count: 11958	hematoma	Homo sapiens	399	18573	OK
+GSE163256	99	GSM4975863	CD14+ monos/macs from hematoma of ICH patient number 2331 on day 2 of study - replicate 2	gene_count: 12458	hematoma	Homo sapiens	399	18573	OK
+GSE163256	100	GSM4975864	CD14+ monos/macs from blood of ICH patient number 2331 on day 3 of study - replicate 1	gene_count: 11796	blood	Homo sapiens	399	18573	OK
+GSE163256	101	GSM4975865	CD14+ monos/macs from hematoma of ICH patient number 2331 on day 3 of study - replicate 1	gene_count: 12675	hematoma	Homo sapiens	399	18573	OK
+GSE163256	102	GSM4975866	CD14+ monos/macs from hematoma of ICH patient number 2331 on day 3 of study - replicate 2	gene_count: 12356	hematoma	Homo sapiens	399	18573	OK
+GSE163256	103	GSM4975867	CD14+ monos/macs from blood of ICH patient number 2331 on day 4 of study - replicate 1	gene_count: 11882	blood	Homo sapiens	399	18573	OK
+GSE163256	104	GSM4975868	CD14+ monos/macs from blood of ICH patient number 2444 on day 3 of study - replicate 1	gene_count: 11905	blood	Homo sapiens	399	18573	OK
+GSE163256	105	GSM4975869	CD14+ monos/macs from blood of ICH patient number 2444 on day 3 of study - replicate 2	gene_count: 12223	blood	Homo sapiens	399	18573	OK
+GSE163256	106	GSM4975870	CD14+ monos/macs from hematoma of ICH patient number 2444 on day 3 of study - replicate 1	gene_count: 11378	hematoma	Homo sapiens	399	18573	OK
+GSE163256	107	GSM4975871	CD14+ monos/macs from blood of ICH patient number 2444 on day 4 of study - replicate 1	gene_count: 12084	blood	Homo sapiens	399	18573	OK
+GSE163256	108	GSM4975872	CD14+ monos/macs from blood of ICH patient number 2444 on day 5 of study - replicate 1	gene_count: 12042	blood	Homo sapiens	399	18573	OK
+GSE163256	109	GSM4975873	CD14+ monos/macs from blood of ICH patient number 2444 on day 5 of study - replicate 2	gene_count: 12662	blood	Homo sapiens	399	18573	OK
+GSE163256	110	GSM4975874	CD14+ monos/macs from blood of ICH patient number 2133 on day 1 of study - replicate 1	gene_count: 12520	blood	Homo sapiens	399	18573	OK
+GSE163256	111	GSM4975875	CD14+ monos/macs from hematoma of ICH patient number 2133 on day 1 of study - replicate 1	gene_count: 13742	hematoma	Homo sapiens	399	18573	OK
+GSE163256	112	GSM4975876	CD14+ monos/macs from hematoma of ICH patient number 2133 on day 1 of study - replicate 2	gene_count: 13640	hematoma	Homo sapiens	399	18573	OK
+GSE163256	113	GSM4975877	CD14+ monos/macs from blood of ICH patient number 2133 on day 2 of study - replicate 1	gene_count: 12677	blood	Homo sapiens	399	18573	OK
+GSE163256	114	GSM4975878	CD14+ monos/macs from hematoma of ICH patient number 2133 on day 2 of study - replicate 1	gene_count: 11459	hematoma	Homo sapiens	399	18573	OK
+GSE163256	115	GSM4975879	CD14+ monos/macs from blood of ICH patient number 2133 on day 3 of study - replicate 1	gene_count: 12766	blood	Homo sapiens	399	18573	OK
+GSE163256	116	GSM4975880	CD14+ monos/macs from blood of ICH patient number 2133 on day 3 of study - replicate 2	gene_count: 14620	blood	Homo sapiens	399	18573	OK
+GSE163256	117	GSM4975881	CD14+ monos/macs from blood of ICH patient number 2133 on day 4 of study - replicate 1	gene_count: 12838	blood	Homo sapiens	399	18573	OK
+GSE163256	118	GSM4975882	CD14+ monos/macs from blood of ICH patient number 2133 on day 5 of study - replicate 1	gene_count: 12887	blood	Homo sapiens	399	18573	OK
+GSE163256	119	GSM4975883	CD14+ monos/macs from blood of ICH patient number 2404 on day 1 of study - replicate 1	gene_count: 12183	blood	Homo sapiens	399	18573	OK
+GSE163256	120	GSM4975884	CD14+ monos/macs from blood of ICH patient number 2404 on day 1 of study - replicate 2	gene_count: 12939	blood	Homo sapiens	399	18573	OK
+GSE163256	121	GSM4975885	CD14+ monos/macs from hematoma of ICH patient number 2404 on day 1 of study - replicate 1	gene_count: 10303	hematoma	Homo sapiens	399	18573	OK
+GSE163256	122	GSM4975886	CD14+ monos/macs from blood of ICH patient number 2404 on day 2 of study - replicate 1	gene_count: 11833	blood	Homo sapiens	399	18573	OK
+GSE163256	123	GSM4975887	CD14+ monos/macs from hematoma of ICH patient number 2404 on day 2 of study - replicate 1	gene_count: 11853	hematoma	Homo sapiens	399	18573	OK
+GSE163256	124	GSM4975888	CD14+ monos/macs from hematoma of ICH patient number 2404 on day 2 of study - replicate 2	gene_count: 12339	hematoma	Homo sapiens	399	18573	OK
+GSE163256	125	GSM4975889	CD14+ monos/macs from blood of ICH patient number 2404 on day 3 of study - replicate 1	gene_count: 11810	blood	Homo sapiens	399	18573	OK
+GSE163256	126	GSM4975890	CD14+ monos/macs from blood of ICH patient number 2404 on day 4 of study - replicate 1	gene_count: 11882	blood	Homo sapiens	399	18573	OK
+GSE163256	127	GSM4975891	CD14+ monos/macs from blood of ICH patient number 2421 on day 1 of study - replicate 1	gene_count: 12234	blood	Homo sapiens	399	18573	OK
+GSE163256	128	GSM4975892	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 1 of study - replicate 2	gene_count: 9098	hematoma	Homo sapiens	399	18573	OK
+GSE163256	129	GSM4975893	CD14+ monos/macs from blood of ICH patient number 2421 on day 2 of study - replicate 1	gene_count: 12614	blood	Homo sapiens	399	18573	OK
+GSE163256	130	GSM4975894	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 2 of study - replicate 1	gene_count: 11904	hematoma	Homo sapiens	399	18573	OK
+GSE163256	131	GSM4975895	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 2 of study - replicate 2	gene_count: 11885	hematoma	Homo sapiens	399	18573	OK
+GSE163256	132	GSM4975896	CD14+ monos/macs from blood of ICH patient number 2421 on day 3 of study - replicate 1	gene_count: 11985	blood	Homo sapiens	399	18573	OK
+GSE163256	133	GSM4975897	CD14+ monos/macs from blood of ICH patient number 2421 on day 3 of study - replicate 2	gene_count: 12513	blood	Homo sapiens	399	18573	OK
+GSE163256	134	GSM4975898	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 3 of study - replicate 1	gene_count: 11612	hematoma	Homo sapiens	399	18573	OK
+GSE163256	135	GSM4975899	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 3 of study - replicate 2	gene_count: 11547	hematoma	Homo sapiens	399	18573	OK
+GSE163256	136	GSM4975900	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 4 of study - replicate 1	gene_count: 11929	hematoma	Homo sapiens	399	18573	OK
+GSE163256	137	GSM4975901	CD14+ monos/macs from hematoma of ICH patient number 2421 on day 4 of study - replicate 2	gene_count: 12253	hematoma	Homo sapiens	399	18573	OK
+GSE163256	138	GSM4975902	CD14+ monos/macs from blood of ICH patient number 2131 on day 1 of study - replicate 1	gene_count: 12212	blood	Homo sapiens	399	18573	OK
+GSE163256	139	GSM4975903	CD14+ monos/macs from hematoma of ICH patient number 2131 on day 1 of study - replicate 1	gene_count: 12250	hematoma	Homo sapiens	399	18573	OK
+GSE163256	140	GSM4975904	CD14+ monos/macs from hematoma of ICH patient number 2131 on day 1 of study - replicate 2	gene_count: 12291	hematoma	Homo sapiens	399	18573	OK
+GSE163256	141	GSM4975905	CD14+ monos/macs from blood of ICH patient number 2131 on day 2 of study - replicate 1	gene_count: 12277	blood	Homo sapiens	399	18573	OK
+GSE163256	142	GSM4975906	CD14+ monos/macs from blood of ICH patient number 2131 on day 2 of study - replicate 2	gene_count: 12558	blood	Homo sapiens	399	18573	OK
+GSE163256	143	GSM4975907	CD14+ monos/macs from blood of ICH patient number 2131 on day 3 of study - replicate 1	gene_count: 12292	blood	Homo sapiens	399	18573	OK
+GSE163256	144	GSM4975908	CD14+ monos/macs from hematoma of ICH patient number 2131 on day 3 of study - replicate 1	gene_count: 11503	hematoma	Homo sapiens	399	18573	OK
+GSE163256	145	GSM4975909	CD14+ monos/macs from blood of ICH patient number 2131 on day 4 of study - replicate 1	gene_count: 12293	blood	Homo sapiens	399	18573	OK
+GSE163256	146	GSM4975910	CD14+ monos/macs from blood of ICH patient number 2131 on day 5 of study - replicate 1	gene_count: 12429	blood	Homo sapiens	399	18573	OK
+GSE163256	147	GSM4975911	CD14+ monos/macs from blood of ICH patient number 2385 on day 1 of study - replicate 1	gene_count: 12287	blood	Homo sapiens	399	18573	OK
+GSE163256	148	GSM4975912	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 1 of study - replicate 1	gene_count: 11772	hematoma	Homo sapiens	399	18573	OK
+GSE163256	149	GSM4975913	CD14+ monos/macs from blood of ICH patient number 2385 on day 2 of study - replicate 1	gene_count: 11907	blood	Homo sapiens	399	18573	OK
+GSE163256	150	GSM4975914	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 2 of study - replicate 1	gene_count: 11169	hematoma	Homo sapiens	399	18573	OK
+GSE163256	151	GSM4975915	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 2 of study - replicate 2	gene_count: 11897	hematoma	Homo sapiens	399	18573	OK
+GSE163256	152	GSM4975916	CD14+ monos/macs from blood of ICH patient number 2385 on day 3 of study - replicate 1	gene_count: 12129	blood	Homo sapiens	399	18573	OK
+GSE163256	153	GSM4975917	CD14+ monos/macs from blood of ICH patient number 2385 on day 3 of study - replicate 2	gene_count: 12125	blood	Homo sapiens	399	18573	OK
+GSE163256	154	GSM4975918	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 3 of study - replicate 1	gene_count: 10421	hematoma	Homo sapiens	399	18573	OK
+GSE163256	155	GSM4975919	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 3 of study - replicate 2	gene_count: 12123	hematoma	Homo sapiens	399	18573	OK
+GSE163256	156	GSM4975920	CD14+ monos/macs from blood of ICH patient number 2385 on day 4 of study - replicate 1	gene_count: 12093	blood	Homo sapiens	399	18573	OK
+GSE163256	157	GSM4975921	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 4 of study - replicate 1	gene_count: 11415	hematoma	Homo sapiens	399	18573	OK
+GSE163256	158	GSM4975922	CD14+ monos/macs from hematoma of ICH patient number 2385 on day 4 of study - replicate 2	gene_count: 11493	hematoma	Homo sapiens	399	18573	OK
+GSE163256	159	GSM4975923	CD14+ monos/macs from blood of ICH patient number 2129 on day 2 of study - replicate 1	gene_count: 12544	blood	Homo sapiens	399	18573	OK
+GSE163256	160	GSM4975924	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 2 of study - replicate 1	gene_count: 12455	hematoma	Homo sapiens	399	18573	OK
+GSE163256	161	GSM4975925	CD14+ monos/macs from blood of ICH patient number 2129 on day 3 of study - replicate 1	gene_count: 12416	blood	Homo sapiens	399	18573	OK
+GSE163256	162	GSM4975926	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 3 of study - replicate 1	gene_count: 9675	hematoma	Homo sapiens	399	18573	OK
+GSE163256	163	GSM4975927	CD14+ monos/macs from blood of ICH patient number 2129 on day 4 of study - replicate 1	gene_count: 12439	blood	Homo sapiens	399	18573	OK
+GSE163256	164	GSM4975928	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 4 of study - replicate 1	gene_count: 12361	hematoma	Homo sapiens	399	18573	OK
+GSE163256	165	GSM4975929	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 4 of study - replicate 2	gene_count: 12794	hematoma	Homo sapiens	399	18573	OK
+GSE163256	166	GSM4975930	CD14+ monos/macs from blood of ICH patient number 2129 on day 5 of study - replicate 1	gene_count: 12259	blood	Homo sapiens	399	18573	OK
+GSE163256	167	GSM4975931	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 5 of study - replicate 1	gene_count: 12652	hematoma	Homo sapiens	399	18573	OK
+GSE163256	168	GSM4975932	CD14+ monos/macs from hematoma of ICH patient number 2129 on day 5 of study - replicate 2	gene_count: 12790	hematoma	Homo sapiens	399	18573	OK
+GSE163256	169	GSM4975933	CD14+ monos/macs from blood of ICH patient number 2215 on day 1 of study - replicate 1	gene_count: 12450	blood	Homo sapiens	399	18573	OK
+GSE163256	170	GSM4975934	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 1 of study - replicate 1	gene_count: 10019	hematoma	Homo sapiens	399	18573	OK
+GSE163256	171	GSM4975935	CD14+ monos/macs from blood of ICH patient number 2215 on day 2 of study - replicate 1	gene_count: 12265	blood	Homo sapiens	399	18573	OK
+GSE163256	172	GSM4975936	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 2 of study - replicate 1	gene_count: 12676	hematoma	Homo sapiens	399	18573	OK
+GSE163256	173	GSM4975937	CD14+ monos/macs from blood of ICH patient number 2215 on day 3 of study - replicate 1	gene_count: 12286	blood	Homo sapiens	399	18573	OK
+GSE163256	174	GSM4975938	CD14+ monos/macs from blood of ICH patient number 2215 on day 3 of study - replicate 2	gene_count: 12696	blood	Homo sapiens	399	18573	OK
+GSE163256	175	GSM4975939	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 3 of study - replicate 1	gene_count: 11924	hematoma	Homo sapiens	399	18573	OK
+GSE163256	176	GSM4975940	CD14+ monos/macs from blood of ICH patient number 2215 on day 4 of study - replicate 1	gene_count: 12296	blood	Homo sapiens	399	18573	OK
+GSE163256	177	GSM4975941	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 4 of study - replicate 1	gene_count: 11977	hematoma	Homo sapiens	399	18573	OK
+GSE163256	178	GSM4975942	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 4 of study - replicate 2	gene_count: 11379	hematoma	Homo sapiens	399	18573	OK
+GSE163256	179	GSM4975943	CD14+ monos/macs from blood of ICH patient number 2215 on day 5 of study - replicate 1	gene_count: 12335	blood	Homo sapiens	399	18573	OK
+GSE163256	180	GSM4975944	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 5 of study - replicate 1	gene_count: 10672	hematoma	Homo sapiens	399	18573	OK
+GSE163256	181	GSM4975945	CD14+ monos/macs from hematoma of ICH patient number 2215 on day 5 of study - replicate 2	gene_count: 10809	hematoma	Homo sapiens	399	18573	OK
+GSE163256	182	GSM4975946	CD14+ monos/macs from blood of ICH patient number 2236 on day 1 of study - replicate 1	gene_count: 12247	blood	Homo sapiens	399	18573	OK
+GSE163256	183	GSM4975947	CD14+ monos/macs from blood of ICH patient number 2236 on day 1 of study - replicate 2	gene_count: 12420	blood	Homo sapiens	399	18573	OK
+GSE163256	184	GSM4975948	CD14+ monos/macs from blood of ICH patient number 2287 on day 1 of study - replicate 1	gene_count: 12272	blood	Homo sapiens	399	18573	OK
+GSE163256	185	GSM4975949	CD14+ monos/macs from hematoma of ICH patient number 2287 on day 1 of study - replicate 1	gene_count: 11667	hematoma	Homo sapiens	399	18573	OK
+GSE163256	186	GSM4975950	CD14+ monos/macs from blood of ICH patient number 2287 on day 2 of study - replicate 1	gene_count: 12314	blood	Homo sapiens	399	18573	OK
+GSE163256	187	GSM4975951	CD14+ monos/macs from hematoma of ICH patient number 2287 on day 2 of study - replicate 1	gene_count: 11611	hematoma	Homo sapiens	399	18573	OK
+GSE163256	188	GSM4975952	CD14+ monos/macs from hematoma of ICH patient number 2287 on day 2 of study - replicate 2	gene_count: 11166	hematoma	Homo sapiens	399	18573	OK
+GSE163256	189	GSM4975953	CD14+ monos/macs from blood of ICH patient number 2287 on day 3 of study - replicate 1	gene_count: 12949	blood	Homo sapiens	399	18573	OK
+GSE163256	190	GSM4975954	CD14+ monos/macs from hematoma of ICH patient number 2287 on day 3 of study - replicate 1	gene_count: 11772	hematoma	Homo sapiens	399	18573	OK
+GSE163256	191	GSM4975955	CD14+ monos/macs from hematoma of ICH patient number 2287 on day 3 of study - replicate 2	gene_count: 11891	hematoma	Homo sapiens	399	18573	OK
+GSE163256	192	GSM4975956	CD14+ monos/macs from blood of ICH patient number 2287 on day 4 of study - replicate 1	gene_count: 12739	blood	Homo sapiens	399	18573	OK
+GSE163256	193	GSM4975957	CD14+ monos/macs from blood of ICH patient number 2287 on day 5 of study - replicate 1	gene_count: 12044	blood	Homo sapiens	399	18573	OK
+GSE163256	194	GSM4975958	CD14+ monos/macs from blood of healthy control number HC067076 on day 1 of study - replicate 1	gene_count: 12671	HC blood	Homo sapiens	399	18573	OK
+GSE163256	195	GSM4975959	CD14+ monos/macs from blood of healthy control number HC067371 on day 1 of study - replicate 1	gene_count: 12615	HC blood	Homo sapiens	399	18573	OK
+GSE163256	196	GSM4975960	CD14+ monos/macs from blood of healthy control number HC067591 on day 1 of study - replicate 1	gene_count: 13847	HC blood	Homo sapiens	399	18573	OK
+GSE163256	197	GSM4975961	CD14+ monos/macs from blood of healthy control number HC067724 on day 1 of study - replicate 1	gene_count: 12239	HC blood	Homo sapiens	399	18573	OK
+GSE163256	198	GSM4975962	CD14+ monos/macs from blood of healthy control number HC067973 on day 1 of study - replicate 1	gene_count: 12441	HC blood	Homo sapiens	399	18573	OK
+GSE163256	199	GSM4975963	Neutrophils from hematoma of ICH patient number 2375 on day 1 of study - replicate 2	gene_count: 9292	hematoma	Homo sapiens	399	18573	OK
+GSE163256	200	GSM4975964	Neutrophils from blood of ICH patient number 2375 on day 2 of study - replicate 1	gene_count: 8796	blood	Homo sapiens	399	18573	OK
+GSE163256	201	GSM4975965	Neutrophils from hematoma of ICH patient number 2375 on day 2 of study - replicate 1	gene_count: 8998	hematoma	Homo sapiens	399	18573	OK
+GSE163256	202	GSM4975966	Neutrophils from hematoma of ICH patient number 2375 on day 2 of study - replicate 2	gene_count: 10059	hematoma	Homo sapiens	399	18573	OK
+GSE163256	203	GSM4975967	Neutrophils from blood of ICH patient number 2375 on day 3 of study - replicate 1	gene_count: 9249	blood	Homo sapiens	399	18573	OK
+GSE163256	204	GSM4975968	Neutrophils from blood of ICH patient number 2375 on day 3 of study - replicate 2	gene_count: 10438	blood	Homo sapiens	399	18573	OK
+GSE163256	205	GSM4975969	Neutrophils from hematoma of ICH patient number 2375 on day 3 of study - replicate 1	gene_count: 9417	hematoma	Homo sapiens	399	18573	OK
+GSE163256	206	GSM4975970	Neutrophils from hematoma of ICH patient number 2375 on day 3 of study - replicate 2	gene_count: 10546	hematoma	Homo sapiens	399	18573	OK
+GSE163256	207	GSM4975971	Neutrophils from blood of ICH patient number 2375 on day 4 of study - replicate 1	gene_count: 9060	blood	Homo sapiens	399	18573	OK
+GSE163256	208	GSM4975972	Neutrophils from blood of ICH patient number 2375 on day 4 of study - replicate 2	gene_count: 10469	blood	Homo sapiens	399	18573	OK
+GSE163256	209	GSM4975973	Neutrophils from hematoma of ICH patient number 2375 on day 4 of study - replicate 1	gene_count: 9659	hematoma	Homo sapiens	399	18573	OK
+GSE163256	210	GSM4975974	Neutrophils from hematoma of ICH patient number 2375 on day 4 of study - replicate 2	gene_count: 11190	hematoma	Homo sapiens	399	18573	OK
+GSE163256	211	GSM4975975	Neutrophils from blood of ICH patient number 2375 on day 5 of study - replicate 1	gene_count: 9340	blood	Homo sapiens	399	18573	OK
+GSE163256	212	GSM4975976	Neutrophils from blood of ICH patient number 2132 on day 1 of study - replicate 1	gene_count: 8938	blood	Homo sapiens	399	18573	OK
+GSE163256	213	GSM4975977	Neutrophils from blood of ICH patient number 2132 on day 2 of study - replicate 1	gene_count: 9025	blood	Homo sapiens	399	18573	OK
+GSE163256	214	GSM4975978	Neutrophils from blood of ICH patient number 2132 on day 3 of study - replicate 1	gene_count: 9235	blood	Homo sapiens	399	18573	OK
+GSE163256	215	GSM4975979	Neutrophils from blood of ICH patient number 2132 on day 3 of study - replicate 2	gene_count: 10269	blood	Homo sapiens	399	18573	OK
+GSE163256	216	GSM4975980	Neutrophils from blood of ICH patient number 2132 on day 4 of study - replicate 1	gene_count: 9742	blood	Homo sapiens	399	18573	OK
+GSE163256	217	GSM4975981	Neutrophils from blood of ICH patient number 2132 on day 4 of study - replicate 2	gene_count: 10654	blood	Homo sapiens	399	18573	OK
+GSE163256	218	GSM4975982	Neutrophils from blood of ICH patient number 2132 on day 5 of study - replicate 1	gene_count: 9977	blood	Homo sapiens	399	18573	OK
+GSE163256	219	GSM4975983	Neutrophils from blood of ICH patient number 2046 on day 1 of study - replicate 1	gene_count: 8792	blood	Homo sapiens	399	18573	OK
+GSE163256	220	GSM4975984	Neutrophils from hematoma of ICH patient number 2046 on day 1 of study - replicate 2	gene_count: 9504	hematoma	Homo sapiens	399	18573	OK
+GSE163256	221	GSM4975985	Neutrophils from blood of ICH patient number 2046 on day 2 of study - replicate 1	gene_count: 9180	blood	Homo sapiens	399	18573	OK
+GSE163256	222	GSM4975986	Neutrophils from blood of ICH patient number 2046 on day 2 of study - replicate 2	gene_count: 9705	blood	Homo sapiens	399	18573	OK
+GSE163256	223	GSM4975987	Neutrophils from hematoma of ICH patient number 2046 on day 2 of study - replicate 1	gene_count: 9320	hematoma	Homo sapiens	399	18573	OK
+GSE163256	224	GSM4975988	Neutrophils from hematoma of ICH patient number 2046 on day 2 of study - replicate 2	gene_count: 9540	hematoma	Homo sapiens	399	18573	OK
+GSE163256	225	GSM4975989	Neutrophils from blood of ICH patient number 2046 on day 3 of study - replicate 1	gene_count: 9404	blood	Homo sapiens	399	18573	OK
+GSE163256	226	GSM4975990	Neutrophils from blood of ICH patient number 2046 on day 3 of study - replicate 2	gene_count: 10868	blood	Homo sapiens	399	18573	OK
+GSE163256	227	GSM4975991	Neutrophils from hematoma of ICH patient number 2046 on day 3 of study - replicate 1	gene_count: 8627	hematoma	Homo sapiens	399	18573	OK
+GSE163256	228	GSM4975992	Neutrophils from hematoma of ICH patient number 2046 on day 3 of study - replicate 2	gene_count: 10416	hematoma	Homo sapiens	399	18573	OK
+GSE163256	229	GSM4975993	Neutrophils from blood of ICH patient number 2046 on day 4 of study - replicate 1	gene_count: 9255	blood	Homo sapiens	399	18573	OK
+GSE163256	230	GSM4975994	Neutrophils from hematoma of ICH patient number 2046 on day 4 of study - replicate 1	gene_count: 9012	hematoma	Homo sapiens	399	18573	OK
+GSE163256	231	GSM4975995	Neutrophils from hematoma of ICH patient number 2046 on day 4 of study - replicate 2	gene_count: 10369	hematoma	Homo sapiens	399	18573	OK
+GSE163256	232	GSM4975996	Neutrophils from blood of ICH patient number 2379 on day 1 of study - replicate 1	gene_count: 10018	blood	Homo sapiens	399	18573	OK
+GSE163256	233	GSM4975997	Neutrophils from blood of ICH patient number 2379 on day 2 of study - replicate 1	gene_count: 9912	blood	Homo sapiens	399	18573	OK
+GSE163256	234	GSM4975998	Neutrophils from blood of ICH patient number 2379 on day 2 of study - replicate 2	gene_count: 10506	blood	Homo sapiens	399	18573	OK
+GSE163256	235	GSM4975999	Neutrophils from hematoma of ICH patient number 2379 on day 2 of study - replicate 1	gene_count: 9397	hematoma	Homo sapiens	399	18573	OK
+GSE163256	236	GSM4976000	Neutrophils from hematoma of ICH patient number 2379 on day 2 of study - replicate 2	gene_count: 9733	hematoma	Homo sapiens	399	18573	OK
+GSE163256	237	GSM4976001	Neutrophils from blood of ICH patient number 2379 on day 3 of study - replicate 1	gene_count: 9495	blood	Homo sapiens	399	18573	OK
+GSE163256	238	GSM4976002	Neutrophils from blood of ICH patient number 2379 on day 3 of study - replicate 2	gene_count: 10873	blood	Homo sapiens	399	18573	OK
+GSE163256	239	GSM4976003	Neutrophils from hematoma of ICH patient number 2379 on day 3 of study - replicate 1	gene_count: 9352	hematoma	Homo sapiens	399	18573	OK
+GSE163256	240	GSM4976004	Neutrophils from hematoma of ICH patient number 2379 on day 3 of study - replicate 2	gene_count: 11016	hematoma	Homo sapiens	399	18573	OK
+GSE163256	241	GSM4976005	Neutrophils from blood of ICH patient number 2379 on day 4 of study - replicate 1	gene_count: 10458	blood	Homo sapiens	399	18573	OK
+GSE163256	242	GSM4976006	Neutrophils from hematoma of ICH patient number 2379 on day 4 of study - replicate 1	gene_count: 9951	hematoma	Homo sapiens	399	18573	OK
+GSE163256	243	GSM4976007	Neutrophils from blood of ICH patient number 2379 on day 5 of study - replicate 1	gene_count: 10295	blood	Homo sapiens	399	18573	OK
+GSE163256	244	GSM4976008	Neutrophils from hematoma of ICH patient number 2379 on day 5 of study - replicate 1	gene_count: 9199	hematoma	Homo sapiens	399	18573	OK
+GSE163256	245	GSM4976009	Neutrophils from hematoma of ICH patient number 2379 on day 5 of study - replicate 2	gene_count: 10765	hematoma	Homo sapiens	399	18573	OK
+GSE163256	246	GSM4976010	Neutrophils from blood of ICH patient number 2449 on day 1 of study - replicate 1	gene_count: 9062	blood	Homo sapiens	399	18573	OK
+GSE163256	247	GSM4976011	Neutrophils from blood of ICH patient number 2449 on day 2 of study - replicate 1	gene_count: 9464	blood	Homo sapiens	399	18573	OK
+GSE163256	248	GSM4976012	Neutrophils from blood of ICH patient number 2449 on day 2 of study - replicate 2	gene_count: 10694	blood	Homo sapiens	399	18573	OK
+GSE163256	249	GSM4976013	Neutrophils from hematoma of ICH patient number 2449 on day 2 of study - replicate 1	gene_count: 9288	hematoma	Homo sapiens	399	18573	OK
+GSE163256	250	GSM4976014	Neutrophils from hematoma of ICH patient number 2449 on day 2 of study - replicate 2	gene_count: 9690	hematoma	Homo sapiens	399	18573	OK
+GSE163256	251	GSM4976015	Neutrophils from blood of ICH patient number 2449 on day 3 of study - replicate 1	gene_count: 8728	blood	Homo sapiens	399	18573	OK
+GSE163256	252	GSM4976016	Neutrophils from blood of ICH patient number 2449 on day 3 of study - replicate 2	gene_count: 10514	blood	Homo sapiens	399	18573	OK
+GSE163256	253	GSM4976017	Neutrophils from blood of ICH patient number 2449 on day 4 of study - replicate 1	gene_count: 9543	blood	Homo sapiens	399	18573	OK
+GSE163256	254	GSM4976018	Neutrophils from blood of ICH patient number 2449 on day 5 of study - replicate 1	gene_count: 10260	blood	Homo sapiens	399	18573	OK
+GSE163256	255	GSM4976019	Neutrophils from blood of ICH patient number 2184 on day 1 of study - replicate 1	gene_count: 9155	blood	Homo sapiens	399	18573	OK
+GSE163256	256	GSM4976020	Neutrophils from blood of ICH patient number 2184 on day 1 of study - replicate 2	gene_count: 9422	blood	Homo sapiens	399	18573	OK
+GSE163256	257	GSM4976021	Neutrophils from hematoma of ICH patient number 2184 on day 1 of study - replicate 1	gene_count: 9002	hematoma	Homo sapiens	399	18573	OK
+GSE163256	258	GSM4976022	Neutrophils from hematoma of ICH patient number 2184 on day 1 of study - replicate 2	gene_count: 9069	hematoma	Homo sapiens	399	18573	OK
+GSE163256	259	GSM4976023	Neutrophils from blood of ICH patient number 2184 on day 2 of study - replicate 2	gene_count: 10620	blood	Homo sapiens	399	18573	OK
+GSE163256	260	GSM4976024	Neutrophils from hematoma of ICH patient number 2184 on day 2 of study - replicate 1	gene_count: 10273	hematoma	Homo sapiens	399	18573	OK
+GSE163256	261	GSM4976025	Neutrophils from hematoma of ICH patient number 2184 on day 2 of study - replicate 2	gene_count: 10898	hematoma	Homo sapiens	399	18573	OK
+GSE163256	262	GSM4976026	Neutrophils from hematoma of ICH patient number 2184 on day 3 of study - replicate 2	gene_count: 9383	hematoma	Homo sapiens	399	18573	OK
+GSE163256	263	GSM4976027	Neutrophils from hematoma of ICH patient number 2184 on day 4 of study - replicate 1	gene_count: 9134	hematoma	Homo sapiens	399	18573	OK
+GSE163256	264	GSM4976028	Neutrophils from hematoma of ICH patient number 2184 on day 4 of study - replicate 2	gene_count: 9370	hematoma	Homo sapiens	399	18573	OK
+GSE163256	265	GSM4976029	Neutrophils from blood of ICH patient number 2184 on day 5 of study - replicate 1	gene_count: 9372	blood	Homo sapiens	399	18573	OK
+GSE163256	266	GSM4976030	Neutrophils from blood of ICH patient number 2457 on day 1 of study - replicate 1	gene_count: 9802	blood	Homo sapiens	399	18573	OK
+GSE163256	267	GSM4976031	Neutrophils from blood of ICH patient number 2457 on day 2 of study - replicate 1	gene_count: 9975	blood	Homo sapiens	399	18573	OK
+GSE163256	268	GSM4976032	Neutrophils from hematoma of ICH patient number 2457 on day 2 of study - replicate 1	gene_count: 9318	hematoma	Homo sapiens	399	18573	OK
+GSE163256	269	GSM4976033	Neutrophils from hematoma of ICH patient number 2457 on day 2 of study - replicate 2	gene_count: 10487	hematoma	Homo sapiens	399	18573	OK
+GSE163256	270	GSM4976034	Neutrophils from blood of ICH patient number 2457 on day 3 of study - replicate 1	gene_count: 9806	blood	Homo sapiens	399	18573	OK
+GSE163256	271	GSM4976035	Neutrophils from blood of ICH patient number 2457 on day 3 of study - replicate 2	gene_count: 10240	blood	Homo sapiens	399	18573	OK
+GSE163256	272	GSM4976036	Neutrophils from hematoma of ICH patient number 2457 on day 3 of study - replicate 1	gene_count: 9379	hematoma	Homo sapiens	399	18573	OK
+GSE163256	273	GSM4976037	Neutrophils from hematoma of ICH patient number 2457 on day 3 of study - replicate 2	gene_count: 9898	hematoma	Homo sapiens	399	18573	OK
+GSE163256	274	GSM4976038	Neutrophils from blood of ICH patient number 2457 on day 4 of study - replicate 1	gene_count: 9732	blood	Homo sapiens	399	18573	OK
+GSE163256	275	GSM4976039	Neutrophils from blood of ICH patient number 2457 on day 4 of study - replicate 2	gene_count: 10167	blood	Homo sapiens	399	18573	OK
+GSE163256	276	GSM4976040	Neutrophils from blood of ICH patient number 2457 on day 5 of study - replicate 1	gene_count: 9760	blood	Homo sapiens	399	18573	OK
+GSE163256	277	GSM4976041	Neutrophils from blood of ICH patient number 2026 on day 1 of study - replicate 1	gene_count: 9749	blood	Homo sapiens	399	18573	OK
+GSE163256	278	GSM4976042	Neutrophils from blood of ICH patient number 2026 on day 2 of study - replicate 1	gene_count: 10094	blood	Homo sapiens	399	18573	OK
+GSE163256	279	GSM4976043	Neutrophils from blood of ICH patient number 2026 on day 2 of study - replicate 2	gene_count: 10737	blood	Homo sapiens	399	18573	OK
+GSE163256	280	GSM4976044	Neutrophils from hematoma of ICH patient number 2026 on day 2 of study - replicate 1	gene_count: 10232	hematoma	Homo sapiens	399	18573	OK
+GSE163256	281	GSM4976045	Neutrophils from hematoma of ICH patient number 2026 on day 2 of study - replicate 2	gene_count: 10209	hematoma	Homo sapiens	399	18573	OK
+GSE163256	282	GSM4976046	Neutrophils from blood of ICH patient number 2026 on day 3 of study - replicate 1	gene_count: 8756	blood	Homo sapiens	399	18573	OK
+GSE163256	283	GSM4976047	Neutrophils from blood of ICH patient number 2026 on day 3 of study - replicate 2	gene_count: 10574	blood	Homo sapiens	399	18573	OK
+GSE163256	284	GSM4976048	Neutrophils from hematoma of ICH patient number 2026 on day 3 of study - replicate 2	gene_count: 10029	hematoma	Homo sapiens	399	18573	OK
+GSE163256	285	GSM4976049	Neutrophils from blood of ICH patient number 2026 on day 4 of study - replicate 1	gene_count: 9013	blood	Homo sapiens	399	18573	OK
+GSE163256	286	GSM4976050	Neutrophils from hematoma of ICH patient number 2026 on day 4 of study - replicate 1	gene_count: 9507	hematoma	Homo sapiens	399	18573	OK
+GSE163256	287	GSM4976051	Neutrophils from hematoma of ICH patient number 2026 on day 4 of study - replicate 2	gene_count: 10903	hematoma	Homo sapiens	399	18573	OK
+GSE163256	288	GSM4976052	Neutrophils from blood of ICH patient number 2026 on day 5 of study - replicate 1	gene_count: 10997	blood	Homo sapiens	399	18573	OK
+GSE163256	289	GSM4976053	Neutrophils from blood of ICH patient number 2331 on day 1 of study - replicate 1	gene_count: 10036	blood	Homo sapiens	399	18573	OK
+GSE163256	290	GSM4976054	Neutrophils from hematoma of ICH patient number 2331 on day 1 of study - replicate 1	gene_count: 9155	hematoma	Homo sapiens	399	18573	OK
+GSE163256	291	GSM4976055	Neutrophils from hematoma of ICH patient number 2331 on day 1 of study - replicate 2	gene_count: 10555	hematoma	Homo sapiens	399	18573	OK
+GSE163256	292	GSM4976056	Neutrophils from blood of ICH patient number 2331 on day 2 of study - replicate 1	gene_count: 10522	blood	Homo sapiens	399	18573	OK
+GSE163256	293	GSM4976057	Neutrophils from blood of ICH patient number 2331 on day 2 of study - replicate 2	gene_count: 10307	blood	Homo sapiens	399	18573	OK
+GSE163256	294	GSM4976058	Neutrophils from hematoma of ICH patient number 2331 on day 2 of study - replicate 2	gene_count: 10361	hematoma	Homo sapiens	399	18573	OK
+GSE163256	295	GSM4976059	Neutrophils from blood of ICH patient number 2331 on day 3 of study - replicate 1	gene_count: 9611	blood	Homo sapiens	399	18573	OK
+GSE163256	296	GSM4976060	Neutrophils from blood of ICH patient number 2331 on day 3 of study - replicate 2	gene_count: 10142	blood	Homo sapiens	399	18573	OK
+GSE163256	297	GSM4976061	Neutrophils from hematoma of ICH patient number 2331 on day 3 of study - replicate 1	gene_count: 9264	hematoma	Homo sapiens	399	18573	OK
+GSE163256	298	GSM4976062	Neutrophils from hematoma of ICH patient number 2331 on day 3 of study - replicate 2	gene_count: 10326	hematoma	Homo sapiens	399	18573	OK
+GSE163256	299	GSM4976063	Neutrophils from blood of ICH patient number 2331 on day 4 of study - replicate 1	gene_count: 9747	blood	Homo sapiens	399	18573	OK
+GSE163256	300	GSM4976064	Neutrophils from blood of ICH patient number 2133 on day 1 of study - replicate 1	gene_count: 9498	blood	Homo sapiens	399	18573	OK
+GSE163256	301	GSM4976065	Neutrophils from hematoma of ICH patient number 2133 on day 1 of study - replicate 1	gene_count: 9491	hematoma	Homo sapiens	399	18573	OK
+GSE163256	302	GSM4976066	Neutrophils from blood of ICH patient number 2133 on day 2 of study - replicate 1	gene_count: 9573	blood	Homo sapiens	399	18573	OK
+GSE163256	303	GSM4976067	Neutrophils from blood of ICH patient number 2133 on day 3 of study - replicate 1	gene_count: 8982	blood	Homo sapiens	399	18573	OK
+GSE163256	304	GSM4976068	Neutrophils from blood of ICH patient number 2133 on day 4 of study - replicate 1	gene_count: 9153	blood	Homo sapiens	399	18573	OK
+GSE163256	305	GSM4976069	Neutrophils from blood of ICH patient number 2133 on day 4 of study - replicate 2	gene_count: 10983	blood	Homo sapiens	399	18573	OK
+GSE163256	306	GSM4976070	Neutrophils from blood of ICH patient number 2133 on day 5 of study - replicate 1	gene_count: 9224	blood	Homo sapiens	399	18573	OK
+GSE163256	307	GSM4976071	Neutrophils from blood of ICH patient number 2404 on day 1 of study - replicate 1	gene_count: 9682	blood	Homo sapiens	399	18573	OK
+GSE163256	308	GSM4976072	Neutrophils from blood of ICH patient number 2404 on day 1 of study - replicate 2	gene_count: 10264	blood	Homo sapiens	399	18573	OK
+GSE163256	309	GSM4976073	Neutrophils from hematoma of ICH patient number 2404 on day 1 of study - replicate 1	gene_count: 9316	hematoma	Homo sapiens	399	18573	OK
+GSE163256	310	GSM4976074	Neutrophils from hematoma of ICH patient number 2404 on day 1 of study - replicate 2	gene_count: 9480	hematoma	Homo sapiens	399	18573	OK
+GSE163256	311	GSM4976075	Neutrophils from blood of ICH patient number 2404 on day 2 of study - replicate 1	gene_count: 9729	blood	Homo sapiens	399	18573	OK
+GSE163256	312	GSM4976076	Neutrophils from blood of ICH patient number 2404 on day 2 of study - replicate 2	gene_count: 9649	blood	Homo sapiens	399	18573	OK
+GSE163256	313	GSM4976077	Neutrophils from hematoma of ICH patient number 2404 on day 2 of study - replicate 1	gene_count: 9789	hematoma	Homo sapiens	399	18573	OK
+GSE163256	314	GSM4976078	Neutrophils from hematoma of ICH patient number 2404 on day 2 of study - replicate 2	gene_count: 10309	hematoma	Homo sapiens	399	18573	OK
+GSE163256	315	GSM4976079	Neutrophils from blood of ICH patient number 2404 on day 3 of study - replicate 1	gene_count: 9001	blood	Homo sapiens	399	18573	OK
+GSE163256	316	GSM4976080	Neutrophils from blood of ICH patient number 2404 on day 4 of study - replicate 1	gene_count: 9493	blood	Homo sapiens	399	18573	OK
+GSE163256	317	GSM4976081	Neutrophils from blood of ICH patient number 2421 on day 1 of study - replicate 1	gene_count: 9629	blood	Homo sapiens	399	18573	OK
+GSE163256	318	GSM4976082	Neutrophils from hematoma of ICH patient number 2421 on day 1 of study - replicate 1	gene_count: 8595	hematoma	Homo sapiens	399	18573	OK
+GSE163256	319	GSM4976083	Neutrophils from hematoma of ICH patient number 2421 on day 1 of study - replicate 2	gene_count: 9730	hematoma	Homo sapiens	399	18573	OK
+GSE163256	320	GSM4976084	Neutrophils from blood of ICH patient number 2421 on day 2 of study - replicate 1	gene_count: 9723	blood	Homo sapiens	399	18573	OK
+GSE163256	321	GSM4976085	Neutrophils from hematoma of ICH patient number 2421 on day 2 of study - replicate 1	gene_count: 9169	hematoma	Homo sapiens	399	18573	OK
+GSE163256	322	GSM4976086	Neutrophils from hematoma of ICH patient number 2421 on day 2 of study - replicate 2	gene_count: 9970	hematoma	Homo sapiens	399	18573	OK
+GSE163256	323	GSM4976087	Neutrophils from blood of ICH patient number 2421 on day 3 of study - replicate 1	gene_count: 10312	blood	Homo sapiens	399	18573	OK
+GSE163256	324	GSM4976088	Neutrophils from blood of ICH patient number 2421 on day 3 of study - replicate 2	gene_count: 10514	blood	Homo sapiens	399	18573	OK
+GSE163256	325	GSM4976089	Neutrophils from hematoma of ICH patient number 2421 on day 3 of study - replicate 1	gene_count: 10294	hematoma	Homo sapiens	399	18573	OK
+GSE163256	326	GSM4976090	Neutrophils from hematoma of ICH patient number 2421 on day 3 of study - replicate 2	gene_count: 11041	hematoma	Homo sapiens	399	18573	OK
+GSE163256	327	GSM4976091	Neutrophils from blood of ICH patient number 2421 on day 4 of study - replicate 1	gene_count: 10316	blood	Homo sapiens	399	18573	OK
+GSE163256	328	GSM4976092	Neutrophils from blood of ICH patient number 2421 on day 4 of study - replicate 2	gene_count: 11277	blood	Homo sapiens	399	18573	OK
+GSE163256	329	GSM4976093	Neutrophils from hematoma of ICH patient number 2421 on day 4 of study - replicate 2	gene_count: 10336	hematoma	Homo sapiens	399	18573	OK
+GSE163256	330	GSM4976094	Neutrophils from blood of ICH patient number 2421 on day 5 of study - replicate 1	gene_count: 10064	blood	Homo sapiens	399	18573	OK
+GSE163256	331	GSM4976095	Neutrophils from blood of ICH patient number 2131 on day 1 of study - replicate 1	gene_count: 10598	blood	Homo sapiens	399	18573	OK
+GSE163256	332	GSM4976096	Neutrophils from hematoma of ICH patient number 2131 on day 1 of study - replicate 2	gene_count: 9221	hematoma	Homo sapiens	399	18573	OK
+GSE163256	333	GSM4976097	Neutrophils from blood of ICH patient number 2131 on day 2 of study - replicate 2	gene_count: 9732	blood	Homo sapiens	399	18573	OK
+GSE163256	334	GSM4976098	Neutrophils from blood of ICH patient number 2131 on day 3 of study - replicate 1	gene_count: 8816	blood	Homo sapiens	399	18573	OK
+GSE163256	335	GSM4976099	Neutrophils from blood of ICH patient number 2131 on day 3 of study - replicate 2	gene_count: 9655	blood	Homo sapiens	399	18573	OK
+GSE163256	336	GSM4976100	Neutrophils from hematoma of ICH patient number 2131 on day 3 of study - replicate 1	gene_count: 9149	hematoma	Homo sapiens	399	18573	OK
+GSE163256	337	GSM4976101	Neutrophils from hematoma of ICH patient number 2131 on day 3 of study - replicate 2	gene_count: 9746	hematoma	Homo sapiens	399	18573	OK
+GSE163256	338	GSM4976102	Neutrophils from blood of ICH patient number 2131 on day 4 of study - replicate 1	gene_count: 9469	blood	Homo sapiens	399	18573	OK
+GSE163256	339	GSM4976103	Neutrophils from blood of ICH patient number 2131 on day 4 of study - replicate 2	gene_count: 10536	blood	Homo sapiens	399	18573	OK
+GSE163256	340	GSM4976104	Neutrophils from blood of ICH patient number 2131 on day 5 of study - replicate 1	gene_count: 9838	blood	Homo sapiens	399	18573	OK
+GSE163256	341	GSM4976105	Neutrophils from hematoma of ICH patient number 2385 on day 1 of study - replicate 1	gene_count: 9112	hematoma	Homo sapiens	399	18573	OK
+GSE163256	342	GSM4976106	Neutrophils from hematoma of ICH patient number 2385 on day 1 of study - replicate 2	gene_count: 9280	hematoma	Homo sapiens	399	18573	OK
+GSE163256	343	GSM4976107	Neutrophils from blood of ICH patient number 2385 on day 2 of study - replicate 1	gene_count: 9614	blood	Homo sapiens	399	18573	OK
+GSE163256	344	GSM4976108	Neutrophils from blood of ICH patient number 2385 on day 2 of study - replicate 2	gene_count: 10642	blood	Homo sapiens	399	18573	OK
+GSE163256	345	GSM4976109	Neutrophils from hematoma of ICH patient number 2385 on day 2 of study - replicate 1	gene_count: 8676	hematoma	Homo sapiens	399	18573	OK
+GSE163256	346	GSM4976110	Neutrophils from hematoma of ICH patient number 2385 on day 2 of study - replicate 2	gene_count: 9801	hematoma	Homo sapiens	399	18573	OK
+GSE163256	347	GSM4976111	Neutrophils from blood of ICH patient number 2385 on day 3 of study - replicate 2	gene_count: 10635	blood	Homo sapiens	399	18573	OK
+GSE163256	348	GSM4976112	Neutrophils from hematoma of ICH patient number 2385 on day 3 of study - replicate 1	gene_count: 8620	hematoma	Homo sapiens	399	18573	OK
+GSE163256	349	GSM4976113	Neutrophils from hematoma of ICH patient number 2385 on day 3 of study - replicate 2	gene_count: 9785	hematoma	Homo sapiens	399	18573	OK
+GSE163256	350	GSM4976114	Neutrophils from blood of ICH patient number 2385 on day 4 of study - replicate 1	gene_count: 9860	blood	Homo sapiens	399	18573	OK
+GSE163256	351	GSM4976115	Neutrophils from hematoma of ICH patient number 2385 on day 4 of study - replicate 1	gene_count: 9286	hematoma	Homo sapiens	399	18573	OK
+GSE163256	352	GSM4976116	Neutrophils from hematoma of ICH patient number 2385 on day 4 of study - replicate 2	gene_count: 10364	hematoma	Homo sapiens	399	18573	OK
+GSE163256	353	GSM4976117	Neutrophils from blood of ICH patient number 2129 on day 2 of study - replicate 1	gene_count: 9254	blood	Homo sapiens	399	18573	OK
+GSE163256	354	GSM4976118	Neutrophils from hematoma of ICH patient number 2129 on day 2 of study - replicate 1	gene_count: 9904	hematoma	Homo sapiens	399	18573	OK
+GSE163256	355	GSM4976119	Neutrophils from hematoma of ICH patient number 2129 on day 2 of study - replicate 2	gene_count: 10815	hematoma	Homo sapiens	399	18573	OK
+GSE163256	356	GSM4976120	Neutrophils from blood of ICH patient number 2129 on day 3 of study - replicate 1	gene_count: 9539	blood	Homo sapiens	399	18573	OK
+GSE163256	357	GSM4976121	Neutrophils from blood of ICH patient number 2129 on day 3 of study - replicate 2	gene_count: 11093	blood	Homo sapiens	399	18573	OK
+GSE163256	358	GSM4976122	Neutrophils from hematoma of ICH patient number 2129 on day 3 of study - replicate 1	gene_count: 10107	hematoma	Homo sapiens	399	18573	OK
+GSE163256	359	GSM4976123	Neutrophils from hematoma of ICH patient number 2129 on day 3 of study - replicate 2	gene_count: 10396	hematoma	Homo sapiens	399	18573	OK
+GSE163256	360	GSM4976124	Neutrophils from blood of ICH patient number 2129 on day 4 of study - replicate 1	gene_count: 9289	blood	Homo sapiens	399	18573	OK
+GSE163256	361	GSM4976125	Neutrophils from hematoma of ICH patient number 2129 on day 4 of study - replicate 1	gene_count: 9583	hematoma	Homo sapiens	399	18573	OK
+GSE163256	362	GSM4976126	Neutrophils from hematoma of ICH patient number 2129 on day 4 of study - replicate 2	gene_count: 11215	hematoma	Homo sapiens	399	18573	OK
+GSE163256	363	GSM4976127	Neutrophils from blood of ICH patient number 2129 on day 5 of study - replicate 1	gene_count: 9614	blood	Homo sapiens	399	18573	OK
+GSE163256	364	GSM4976128	Neutrophils from hematoma of ICH patient number 2129 on day 5 of study - replicate 1	gene_count: 9592	hematoma	Homo sapiens	399	18573	OK
+GSE163256	365	GSM4976129	Neutrophils from hematoma of ICH patient number 2129 on day 5 of study - replicate 2	gene_count: 10756	hematoma	Homo sapiens	399	18573	OK
+GSE163256	366	GSM4976130	Neutrophils from blood of ICH patient number 2215 on day 1 of study - replicate 1	gene_count: 9666	blood	Homo sapiens	399	18573	OK
+GSE163256	367	GSM4976131	Neutrophils from hematoma of ICH patient number 2215 on day 1 of study - replicate 1	gene_count: 9391	hematoma	Homo sapiens	399	18573	OK
+GSE163256	368	GSM4976132	Neutrophils from hematoma of ICH patient number 2215 on day 1 of study - replicate 2	gene_count: 10704	hematoma	Homo sapiens	399	18573	OK
+GSE163256	369	GSM4976133	Neutrophils from blood of ICH patient number 2215 on day 2 of study - replicate 1	gene_count: 9457	blood	Homo sapiens	399	18573	OK
+GSE163256	370	GSM4976134	Neutrophils from blood of ICH patient number 2215 on day 2 of study - replicate 2	gene_count: 10729	blood	Homo sapiens	399	18573	OK
+GSE163256	371	GSM4976135	Neutrophils from hematoma of ICH patient number 2215 on day 2 of study - replicate 1	gene_count: 8696	hematoma	Homo sapiens	399	18573	OK
+GSE163256	372	GSM4976136	Neutrophils from blood of ICH patient number 2215 on day 3 of study - replicate 1	gene_count: 9801	blood	Homo sapiens	399	18573	OK
+GSE163256	373	GSM4976137	Neutrophils from hematoma of ICH patient number 2215 on day 3 of study - replicate 1	gene_count: 8880	hematoma	Homo sapiens	399	18573	OK
+GSE163256	374	GSM4976138	Neutrophils from hematoma of ICH patient number 2215 on day 3 of study - replicate 2	gene_count: 10957	hematoma	Homo sapiens	399	18573	OK
+GSE163256	375	GSM4976139	Neutrophils from blood of ICH patient number 2215 on day 4 of study - replicate 1	gene_count: 10068	blood	Homo sapiens	399	18573	OK
+GSE163256	376	GSM4976140	Neutrophils from hematoma of ICH patient number 2215 on day 4 of study - replicate 2	gene_count: 9799	hematoma	Homo sapiens	399	18573	OK
+GSE163256	377	GSM4976141	Neutrophils from blood of ICH patient number 2215 on day 5 of study - replicate 1	gene_count: 9293	blood	Homo sapiens	399	18573	OK
+GSE163256	378	GSM4976142	Neutrophils from hematoma of ICH patient number 2215 on day 5 of study - replicate 1	gene_count: 9096	hematoma	Homo sapiens	399	18573	OK
+GSE163256	379	GSM4976143	Neutrophils from hematoma of ICH patient number 2215 on day 5 of study - replicate 2	gene_count: 10341	hematoma	Homo sapiens	399	18573	OK
+GSE163256	380	GSM4976144	Neutrophils from blood of ICH patient number 2287 on day 1 of study - replicate 1	gene_count: 10082	blood	Homo sapiens	399	18573	OK
+GSE163256	381	GSM4976145	Neutrophils from hematoma of ICH patient number 2287 on day 1 of study - replicate 1	gene_count: 9844	hematoma	Homo sapiens	399	18573	OK
+GSE163256	382	GSM4976146	Neutrophils from hematoma of ICH patient number 2287 on day 1 of study - replicate 2	gene_count: 9208	hematoma	Homo sapiens	399	18573	OK
+GSE163256	383	GSM4976147	Neutrophils from blood of ICH patient number 2287 on day 2 of study - replicate 1	gene_count: 9627	blood	Homo sapiens	399	18573	OK
+GSE163256	384	GSM4976148	Neutrophils from blood of ICH patient number 2287 on day 3 of study - replicate 1	gene_count: 10344	blood	Homo sapiens	399	18573	OK
+GSE163256	385	GSM4976149	Neutrophils from hematoma of ICH patient number 2287 on day 3 of study - replicate 1	gene_count: 9224	hematoma	Homo sapiens	399	18573	OK
+GSE163256	386	GSM4976150	Neutrophils from blood of ICH patient number 2287 on day 4 of study - replicate 1	gene_count: 10364	blood	Homo sapiens	399	18573	OK
+GSE163256	387	GSM4976151	Neutrophils from blood of ICH patient number 2287 on day 5 of study - replicate 1	gene_count: 10198	blood	Homo sapiens	399	18573	OK
+GSE163256	388	GSM4976152	Neutrophils from HC blood of ICH patient number HC067076 on day 1 of study - replicate 1	gene_count: 8706	HC blood	Homo sapiens	399	18573	OK
+GSE163256	389	GSM4976153	Neutrophils from HC blood of ICH patient number HC067076 on day 1 of study - replicate 2	gene_count: 10764	HC blood	Homo sapiens	399	18573	OK
+GSE163256	390	GSM4976154	Neutrophils from HC blood of ICH patient number HC067371 on day 1 of study - replicate 1	gene_count: 10820	HC blood	Homo sapiens	399	18573	OK
+GSE163256	391	GSM4976155	Neutrophils from HC blood of ICH patient number HC067371 on day 1 of study - replicate 2	gene_count: 8762	HC blood	Homo sapiens	399	18573	OK
+GSE163256	392	GSM4976156	Neutrophils from HC blood of ICH patient number HC067371 on day 1 of study - replicate 3	gene_count: 10154	HC blood	Homo sapiens	399	18573	OK
+GSE163256	393	GSM4976157	Neutrophils from HC blood of ICH patient number HC067412 on day 1 of study - replicate 2	gene_count: 9172	HC blood	Homo sapiens	399	18573	OK
+GSE163256	394	GSM4976158	Neutrophils from HC blood of ICH patient number HC067591 on day 1 of study - replicate 1	gene_count: 9345	HC blood	Homo sapiens	399	18573	OK
+GSE163256	395	GSM4976159	Neutrophils from HC blood of ICH patient number HC067591 on day 1 of study - replicate 2	gene_count: 9760	HC blood	Homo sapiens	399	18573	OK
+GSE163256	396	GSM4976160	Neutrophils from HC blood of ICH patient number HC067591 on day 1 of study - replicate 3	gene_count: 10298	HC blood	Homo sapiens	399	18573	OK
+GSE163256	397	GSM4976161	Neutrophils from HC blood of ICH patient number HC067973 on day 1 of study - replicate 1	gene_count: 9733	HC blood	Homo sapiens	399	18573	OK
+GSE163256	398	GSM4976162	Neutrophils from HC blood of ICH patient number HC067973 on day 1 of study - replicate 2	gene_count: 10156	HC blood	Homo sapiens	399	18573	OK
+GSE163256	399	GSM4976163	Neutrophils from HC blood of ICH patient number HC067973 on day 1 of study - replicate 3	gene_count: 9979	HC blood	Homo sapiens	399	18573	OK
+GSE266873	1	GSM8255340	sample1_1_ICH_2h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	2	GSM8255341	sample1_2_ICH_3h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	3	GSM8255342	sample1_3_ICH_2h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	4	GSM8255343	sample2_1_ICH_12h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	5	GSM8255344	sample2_2_ICH_12h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	6	GSM8255345	sample2_3_ICH_12h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	7	GSM8255346	sample3_1_ICH_26h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	8	GSM8255347	sample3_2_ICH_28h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE266873	9	GSM8255348	sample3_3_ICH_32h	cell type: microglia, neutrophil	perihematomal edema tissue of post-intracerebral hemorrhage	Homo sapiens	9	24676	OK
+GSE333172	1	GSM9758326	Patient 1 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	2	GSM9758327	Patient 1 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	3	GSM9758328	Patient 2 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	4	GSM9758329	Patient 2 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	5	GSM9758330	Patient 3 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	6	GSM9758331	Patient 3 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	7	GSM9758332	Patient 4 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	8	GSM9758333	Patient 4 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	9	GSM9758334	Patient 5 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	10	GSM9758335	Patient 5 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	11	GSM9758336	Patient 6 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	12	GSM9758337	Patient 6 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	13	GSM9758338	Patient 7 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	14	GSM9758339	Patient 7 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	15	GSM9758340	Patient 8 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	16	GSM9758341	Patient 8 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	17	GSM9758342	Patient 9 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	18	GSM9758343	Patient 9 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE333172	19	GSM9758344	Patient 10 Blood	tissue: blood	blood	Homo sapiens	20	24676	OK
+GSE333172	20	GSM9758345	Patient 10 Hematoma	tissue: hematoma	hematoma	Homo sapiens	20	24676	OK
+GSE167593	1	GSM5111158	control	tissue: brain	Murine brain tissue	Mus musculus	3	24247	OK
+GSE167593	2	GSM5111159	Ischemic Stroke (IS)	tissue: brain	Murine brain tissue	Mus musculus	3	24247	OK
+GSE167593	3	GSM5111160	Hemorrhagic Stroke (HS)	tissue: brain	Murine brain tissue	Mus musculus	3	24247	OK
+GSE277487	1	GSM8523257	Mouse_STBI_group1_1	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	2	GSM8523258	Mouse_STBI_group1_2	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	3	GSM8523259	Mouse_STBI_group1_3	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	4	GSM8523260	Mouse_STBI_group2_1	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	5	GSM8523261	Mouse_STBI_group2_2	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	6	GSM8523262	Mouse_STBI_group2_3	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	7	GSM8523263	Mouse_STBI_group3_1	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	8	GSM8523264	Mouse_STBI_group3_2	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	9	GSM8523265	Mouse_STBI_group3_3	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	10	GSM8523266	Mouse_Ctrl_1	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	11	GSM8523267	Mouse_Ctrl_2	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE277487	12	GSM8523268	Mouse_Ctrl_3	age: 8 weeks	brain cortex	Mus musculus	12	24247	OK
+GSE175430	1	GSM5333250	WT TBI d4_1	tissue: ipsilateral brain hemisphere	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	2	GSM5333251	WT TBI d4_2	tissue: ipsilateral brain hemisphere	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	3	GSM5333252	WT TBI d4_3	tissue: ipsilateral brain hemisphere	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	4	GSM5333253	CCR2 KO TBI d4_4		originally from The Jackson Laboratory, colony bred at San Francisco VA Animal Facility	Mus musculus	11	24247	OK
+GSE175430	5	GSM5333254	CCR2 KO TBI d4_5		originally from The Jackson Laboratory, colony bred at San Francisco VA Animal Facility	Mus musculus	11	24247	OK
+GSE175430	6	GSM5333255	CCR2 KO TBI d4_6		originally from The Jackson Laboratory, colony bred at San Francisco VA Animal Facility	Mus musculus	11	24247	OK
+GSE175430	7	GSM5333256	WT normal_7	tissue: brain	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	8	GSM5333257	WT normal_8	tissue: brain	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	9	GSM5333258	WT normal_9	tissue: brain	The Jackson Laboratory	Mus musculus	11	24247	OK
+GSE175430	10	GSM5333259	CCR2 KO normal_10		originally from The Jackson Laboratory, colony bred at San Francisco VA Animal Facility	Mus musculus	11	24247	OK
+GSE175430	11	GSM5333260	CCR2 KO normal_11		originally from The Jackson Laboratory, colony bred at San Francisco VA Animal Facility	Mus musculus	11	24247	OK
+GSE129927	1	GSM3728242	contralateral sample from CCI-treated animal #1, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	2	GSM3728243	contralateral sample from CCI-treated animal #2, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	3	GSM3728244	contralateral sample from CCI-treated animal #3, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	4	GSM3728245	contralateral sample from CCI-treated animal #5, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	5	GSM3728246	contralateral sample from sham-treated animal #4, collected on day 4 after sham	time: day 4 after sham	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	6	GSM3728247	contralateral sample from sham-treated animal #6, collected on day 4 after sham	time: day 4 after sham	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	7	GSM3728248	contralateral sample from sham-treated animal #8, collected on day 4 after sham	time: day 4 after sham	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	8	GSM3728249	ipsilateral sample from CCI-treated animal #1, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	9	GSM3728250	ipsilateral sample from CCI-treated animal #2, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	10	GSM3728251	ipsilateral sample from CCI-treated animal #3, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	11	GSM3728252	ipsilateral sample from CCI-treated animal #5, collected on day 4 after CCI	time: day 4 after CCI	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	12	GSM3728253	ipsilateral sample from sham-treated animal #4, collected on day 4 after sham	time: day 4 after sham	brain hemisphere	Mus musculus	13	17021	OK
+GSE129927	13	GSM3728254	ipsilateral sample from sham-treated animal #6, collected on day 4 after sham	time: day 4 after sham	brain hemisphere	Mus musculus	13	17021	OK
+GSE318960	1	GSM9507067	brain vasc WT 12 months rep 1	age: 12 months	mouse cerebrovasculature_WT_12 months_male1	Mus musculus	6	30172	OK
+GSE318960	2	GSM9507068	brain vasc WT 12 months rep 2	age: 12 months	mouse cerebrovasculature_WT_12 months_male2	Mus musculus	6	30172	OK
+GSE318960	3	GSM9507069	brain vasc WT 12 months rep 3	age: 12 months	mouse cerebrovasculature_WT_12 months_male3	Mus musculus	6	30172	OK
+GSE318960	4	GSM9507070	brain vasc ArcSwe 12 months rep 1	age: 12 months	mouse cerebrovasculature_ArcSwe_12 months_male1	Mus musculus	6	30172	OK
+GSE318960	5	GSM9507071	brain vasc ArcSwe 12 months rep 2	age: 12 months	mouse cerebrovasculature_ArcSwe_12 months_male2	Mus musculus	6	30172	OK
+GSE318960	6	GSM9507072	brain vasc ArcSwe 12 months rep 3	age: 12 months	mouse cerebrovasculature_ArcSwe_12 months_male3	Mus musculus	6	30172	OK
+GSE300113	1	GSM9053851	brain vasc_NLGF_3 months_rep 1	batch: 20201113	mouse cerebrovasculature_AD_3 months_male	Mus musculus	59	30172	OK
+GSE300113	2	GSM9053852	brain vasc_WT_3 months_rep 1	batch: 20201113	mouse cerebrovasculature_WT_3 months_male	Mus musculus	59	30172	OK
+GSE300113	3	GSM9053853	brain vasc_WT_3 months_rep 2	batch: 20201113	mouse cerebrovasculature_WT_3 months_male	Mus musculus	59	30172	OK
+GSE300113	4	GSM9053854	brain vasc_NLGF_12 months_rep 1	batch: 20210106	mouse cerebrovasculature_AD_12 months_male	Mus musculus	59	30172	OK
+GSE300113	5	GSM9053855	brain vasc_WT_12 months_rep 1	batch: 20210106	mouse cerebrovasculature_WT_12 months_male	Mus musculus	59	30172	OK
+GSE300113	6	GSM9053856	brain vasc_WT_12 months_rep 2	batch: 20210107	mouse cerebrovasculature_WT_12 months_male	Mus musculus	59	30172	OK
+GSE300113	7	GSM9053857	brain vasc_NLGF_12 months_rep 2	batch: 20210107	mouse cerebrovasculature_AD_12 months_male	Mus musculus	59	30172	OK
+GSE300113	8	GSM9053858	brain vasc_NLGF_6 months_rep 1	batch: 20210121	mouse cerebrovasculature_AD_6 months_male	Mus musculus	59	30172	OK
+GSE300113	9	GSM9053859	brain vasc_NLGF_6 months_rep 2	batch: 20210121	mouse cerebrovasculature_AD_6 months_male	Mus musculus	59	30172	OK
+GSE300113	10	GSM9053860	brain vasc_WT_6 months_rep 1	batch: 20210121	mouse cerebrovasculature_WT_6 months_male	Mus musculus	59	30172	OK
+GSE300113	11	GSM9053861	brain vasc_WT_12 months_rep 3	batch: 20210211	mouse cerebrovasculature_WT_12 months_female	Mus musculus	59	30172	OK
+GSE300113	12	GSM9053862	brain vasc_Tg350_9 months _rep 1	batch: 20210225	mouse cerebrovasculature_Tg350_9 months _female	Mus musculus	59	30172	OK
+GSE300113	13	GSM9053863	brain vasc_Tg350_9 months _rep 2	batch: 20210225	mouse cerebrovasculature_Tg350_9 months _male	Mus musculus	59	30172	OK
+GSE300113	14	GSM9053864	brain vasc_Tg350_3 months_rep 1	batch: 20210302	mouse cerebrovasculature_Tg350_3 months_male	Mus musculus	59	30172	OK
+GSE300113	15	GSM9053865	brain vasc_Tg350_3 months_rep 2	batch: 20210303	mouse cerebrovasculature_Tg350_3 months_female	Mus musculus	59	30172	OK
+GSE300113	16	GSM9053866	brain vasc_Tg350_9 months _rep 3	batch: 20210420	mouse cerebrovasculature_Tg350_9 months _female	Mus musculus	59	30172	OK
+GSE300113	17	GSM9053867	brain vasc_NLGF_9 months _rep 1	batch: 20210518	mouse cerebrovasculature_AD_9 months _male	Mus musculus	59	30172	OK
+GSE300113	18	GSM9053868	brain vasc_NLGF_9 months _rep 2	batch: 20210518	mouse cerebrovasculature_AD_9 months _male	Mus musculus	59	30172	OK
+GSE300113	19	GSM9053869	brain vasc_WT_9 months _rep 1	batch: 20210518	mouse cerebrovasculature_WT_9 months _male	Mus musculus	59	30172	OK
+GSE300113	20	GSM9053870	brain vasc_NLGF_9 months _rep 3	batch: 20210519	mouse cerebrovasculature_AD_9 months _male	Mus musculus	59	30172	OK
+GSE300113	21	GSM9053871	brain vasc_NLGF_6 months_rep 3	batch: 20210519	mouse cerebrovasculature_AD_6 months_male	Mus musculus	59	30172	OK
+GSE300113	22	GSM9053872	brain vasc_Tg350_3 months_rep 3	batch: 20210525	mouse cerebrovasculature_Tg350_3 months_male	Mus musculus	59	30172	OK
+GSE300113	23	GSM9053873	brain vasc_Tg350_12 months_rep 1	batch: 20210527	mouse cerebrovasculature_Tg350_12 months_male	Mus musculus	59	30172	OK
+GSE300113	24	GSM9053874	brain vasc_Tg350_6 months_rep 1	batch: 20210616	mouse cerebrovasculature_Tg350_6 months_male	Mus musculus	59	30172	OK
+GSE300113	25	GSM9053875	brain vasc_Tg350_6 months_rep 2	batch: 20210616	mouse cerebrovasculature_Tg350_6 months_female	Mus musculus	59	30172	OK
+GSE300113	26	GSM9053876	brain vasc_Tg350_6 months_rep 3	batch: 20210618	mouse cerebrovasculature_Tg350_6 months_female	Mus musculus	59	30172	OK
+GSE300113	27	GSM9053877	brain vasc_Tg350_12 months_rep 2	batch: 20210902	mouse cerebrovasculature_Tg350_12 months_female	Mus musculus	59	30172	OK
+GSE300113	28	GSM9053878	brain vasc_TBI_3 days_rep 1	batch: 20210915	mouse cerebrovasculature_TBI_3 days_male	Mus musculus	59	30172	OK
+GSE300113	29	GSM9053879	brain vasc_Sham_3 days_rep 1	batch: 20210915	mouse cerebrovasculature_Sham_3 days_male	Mus musculus	59	30172	OK
+GSE300113	30	GSM9053880	brain vasc_TBI_3 days_rep 2	batch: 20210922	mouse cerebrovasculature_TBI_3 days_male	Mus musculus	59	30172	OK
+GSE300113	31	GSM9053881	brain vasc_Sham_7 days_rep 1	batch: 20210929	mouse cerebrovasculature_Sham_7 days_male	Mus musculus	59	30172	OK
+GSE300113	32	GSM9053882	brain vasc_TBI_7 days_rep 1	batch: 20210929	mouse cerebrovasculature_TBI_7 days_male	Mus musculus	59	30172	OK
+GSE300113	33	GSM9053883	brain vasc_Sham_7 days_rep 2	batch: 20211006	mouse cerebrovasculature_Sham_7 days_male	Mus musculus	59	30172	OK
+GSE300113	34	GSM9053884	brain vasc_TBI_7 days_rep 2	batch: 20211006	mouse cerebrovasculature_TBI_7 days_male	Mus musculus	59	30172	OK
+GSE300113	35	GSM9053885	brain vasc_Sham_7 days_rep 3	batch: 20211006	mouse cerebrovasculature_Sham_7 days_male	Mus musculus	59	30172	OK
+GSE300113	36	GSM9053886	brain vasc_TBI_28 days _rep 3	batch: 20211104	mouse cerebrovasculature_TBI_28 days _male	Mus musculus	59	30172	OK
+GSE300113	37	GSM9053887	brain vasc_Sham_28 days_rep 1	batch: 20211104	mouse cerebrovasculature_Sham_28 days_male	Mus musculus	59	30172	OK
+GSE300113	38	GSM9053888	brain vasc_TBI_28 days_rep 1	batch: 20211104	mouse cerebrovasculature_TBI_28 days_male	Mus musculus	59	30172	OK
+GSE300113	39	GSM9053889	brain vasc_Sham_3 days_rep 2	batch: 20211117	mouse cerebrovasculature_Sham_3 days_male	Mus musculus	59	30172	OK
+GSE300113	40	GSM9053890	brain vasc_TBI_3 days_rep 3	batch: 20211117	mouse cerebrovasculature_TBI_3 days_male	Mus musculus	59	30172	OK
+GSE300113	41	GSM9053891	brain vasc_Sham_3 days_rep 3	batch: 20211117	mouse cerebrovasculature_Sham_3 days_male	Mus musculus	59	30172	OK
+GSE300113	42	GSM9053892	brain vasc_TBI_7 days _rep 3	batch: 20211117	mouse cerebrovasculature_TBI_7 days _male	Mus musculus	59	30172	OK
+GSE300113	43	GSM9053893	brain vasc_Sham_28 days_rep 2	batch: 20211202	mouse cerebrovasculature_Sham_28 days_male	Mus musculus	59	30172	OK
+GSE300113	44	GSM9053894	brain vasc_Sham_28 days_rep 3	batch: 20211202	mouse cerebrovasculature_Sham_28 days_male	Mus musculus	59	30172	OK
+GSE300113	45	GSM9053895	brain vasc_TBI_28 days_rep 2	batch: 20211202	mouse cerebrovasculature_TBI_28 days_male	Mus musculus	59	30172	OK
+GSE300113	46	GSM9053896	brain vasc_Sham_12 hrs_rep 1	batch: 20220113	mouse cerebrovasculature_Sham_12 hrs_male	Mus musculus	59	30172	OK
+GSE300113	47	GSM9053897	brain vasc_Sham_12 hrs_rep 2	batch: 20220120	mouse cerebrovasculature_Sham_12 hrs_male	Mus musculus	59	30172	OK
+GSE300113	48	GSM9053898	brain vasc_TBI_12 hrs_rep 1	batch: 20220120	mouse cerebrovasculature_TBI_12 hrs_male	Mus musculus	59	30172	OK
+GSE300113	49	GSM9053899	brain vasc_TBI_12 hrs_rep 2	batch: 20220120	mouse cerebrovasculature_TBI_12 hrs_male	Mus musculus	59	30172	OK
+GSE300113	50	GSM9053900	brain vasc_WT_6 months_rep 2	batch: 20230830	mouse cerebrovasculature_WT_6 months_male	Mus musculus	59	30172	OK
+GSE300113	51	GSM9053901	brain vasc_NLGF_12 months_rep 3	batch: 20230830	mouse cerebrovasculature_AD_12 months_male	Mus musculus	59	30172	OK
+GSE300113	52	GSM9053902	brain vasc_WT_9 months _rep 2	batch: 20230830	mouse cerebrovasculature_WT_9 months _male	Mus musculus	59	30172	OK
+GSE300113	53	GSM9053903	brain vasc_WT_6 months_rep 3	batch: 20230830	mouse cerebrovasculature_WT_6 months_male	Mus musculus	59	30172	OK
+GSE300113	54	GSM9053904	brain vasc_Tg350_12 months_rep 3	batch: 20230830	mouse cerebrovasculature_Tg350_12 months_female	Mus musculus	59	30172	OK
+GSE300113	55	GSM9053905	brain vasc_WT_9 months _rep 3	batch: 20230830	mouse cerebrovasculature_WT_9 months _male	Mus musculus	59	30172	OK
+GSE300113	56	GSM9053906	brain vasc_WT_3 months_rep 3	batch: 20231031	mouse cerebrovasculature_WT_3 months_male	Mus musculus	59	30172	OK
+GSE300113	57	GSM9053907	brain vasc_NLGF_3 months_rep 2	batch: 20231031	mouse cerebrovasculature_AD_3 months_male	Mus musculus	59	30172	OK
+GSE300113	58	GSM9053908	brain vasc_WT_12 months_rep 4	batch: 20231031	mouse cerebrovasculature_WT_12 months_male	Mus musculus	59	30172	OK
+GSE300113	59	GSM9053909	brain vasc_NLGF_3 months_rep 3	batch: 20231031	mouse cerebrovasculature_AD_3 months_male	Mus musculus	59	30172	OK
+GSE327284	1	GSM9652794	Mouse brain, CCI, 3 days	age: 3 months	Brain	Mus musculus	2	30172	OK
+GSE327284	2	GSM9652795	Mouse brain, CCI, 28 days	age: 3 months	Brain	Mus musculus	2	30172	OK

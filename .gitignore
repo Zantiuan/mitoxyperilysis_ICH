@@ -1,0 +1,24 @@
+# Bulk data / processed objects (hundreds of MB) -- regenerate from GEO
+data/
+*.rds
+*.RDS
+
+# Compressed raw downloads
+*.gz
+*.tar
+*.zip
+
+# Logs and OS/editor files
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.Rproj.user/
+*.Rhistory
+*.RData
+
+# Local IDE / environment
+.positron/
+.vscode/
+.Renviron

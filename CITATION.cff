@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this repository."
+title: "Mitoxyperilysis scoring in murine intracerebral hemorrhage: analysis code and figures"
+type: software
+authors:
+  - family-names: "Please add"
+    given-names: "Author"
+    affiliation: "Please add institution"
+version: 0.1.0
+date-released: 2026-12-11
+keywords:
+  - intracerebral hemorrhage
+  - single-cell RNA sequencing
+  - mitoxyperilysis
+  - mitochondrial stress
+  - cell-cell communication
+license: MIT
+repository-code: "PLEASE_FILL_GITHUB_URL"
+doi: "PLEASE_FILL_ZENODO_DOI_AFTER_ARCHIVING"
+preferred-citation:
+  type: article
+  title: "A single-cell atlas of mitoxyperilysis scoring in murine intracerebral hemorrhage reveals myeloid cell enrichment and enhanced intercellular communication"
+  journal: "IBRO Neuroscience Reports"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: "Please add"
+      given-names: "Author"
