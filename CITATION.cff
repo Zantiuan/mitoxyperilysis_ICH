@@ -16,7 +16,7 @@ keywords:
   - cell-cell communication
 license: MIT
 repository-code: "https://github.com/Zantiuan/mitoxyperilysis_ICH"
-doi: "PLEASE_FILL_ZENODO_DOI_AFTER_ARCHIVING"
+doi: "10.5281/zenodo.25108075"
 preferred-citation:
   type: article
   title: "A single-cell atlas of mitoxyperilysis scoring in murine intracerebral hemorrhage reveals myeloid cell enrichment and enhanced intercellular communication"

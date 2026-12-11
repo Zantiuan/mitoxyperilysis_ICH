@@ -2,9 +2,9 @@
 
 Short answer: **upload the code repository to BOTH**. GitHub makes the code browsable and versioned; Zenodo gives it a citable DOI, which is what journals and reviewers can reference. Zenodo can be linked to GitHub so each release is archived automatically.
 
-**Current status:** the repository has been created and populated at
-**https://github.com/Zantiuan/mitoxyperilysis_ICH** (branch `main`, initial commit `70125e3`).
-Only the Zenodo archiving step remains.
+**Current status:** the repository is created and populated at
+**https://github.com/Zantiuan/mitoxyperilysis_ICH** (branch `main`), and has been archived on Zenodo with DOI
+**10.5281/zenodo.25108075** (https://doi.org/10.5281/zenodo.25108075). The Zenodo record still has placeholder creator metadata — update it with the real author names.
 
 ---
 
@@ -42,9 +42,9 @@ git push -u origin main
 
 ## 3. Then update the manuscript and metadata
 
-Once Zenodo issues the DOI, replace the two `[ZENODO DOI — to be inserted]` placeholders in `docs/manuscript_IBRO_draft.md` (Section 2.7 and Data availability statement) and set the `doi` field in `CITATION.cff`. Suggested final wording:
+The DOI has been issued and inserted into `docs/manuscript_IBRO_draft.md` (Section 2.7 and Data availability statement) and into the `doi` field of `CITATION.cff`. Final wording now reads:
 
-- Section 2.7: "...available at https://github.com/Zantiuan/mitoxyperilysis_ICH, archived at https://doi.org/10.5281/zenodo.XXXXXXX."
+- Section 2.7: "...available at https://github.com/Zantiuan/mitoxyperilysis_ICH, archived at https://doi.org/10.5281/zenodo.25108075."
 - Data availability statement: same URL/DOI.
 
 No DOI is invented here — insert only the real value issued by Zenodo.
