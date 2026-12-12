@@ -1,0 +1,10 @@
+"test","value"
+"true_12gene_HS_myeloid_mean",0.321417142639931
+"true_12gene_HS_nonmyeloid_mean",-0.116108093826156
+"true_12gene_diff",0.437525236466087
+"perm_null_diff_mean",-0.0376064628353633
+"perm_null_diff_sd",0.121953558669199
+"perm_p_value",0.000999000999000999
+"core5_HS_myeloid_mean",0.00619822943318216
+"core5_HS_nonmyeloid_mean",-0.00223903615928212
+"core5_wilcox_p",0.000820268244851331
