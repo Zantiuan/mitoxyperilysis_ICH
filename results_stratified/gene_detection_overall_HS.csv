@@ -1,0 +1,13 @@
+"gene","group","pct_expressing_HS","mean_log_expr_HS"
+"BAK1","core_5",7.31,0.0604
+"BAX","core_5",51.18,0.5836
+"BID","core_5",4.27,0.0386
+"RHOA","core_5",86.55,1.6282
+"RICTOR","core_5",23.43,0.2342
+"TLR2","immune_7",11.86,0.1367
+"TLR4","immune_7",5.21,0.0476
+"TLR7","immune_7",9.57,0.098
+"TLR8","immune_7",0.14,0.0011
+"MYD88","immune_7",15.4,0.1551
+"TNFRSF1A","immune_7",22.31,0.2461
+"TNFRSF1B","immune_7",11,0.1077

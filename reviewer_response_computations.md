@@ -61,3 +61,70 @@ Key: the **largest cohort (n=27) shows NO macrophage/microglia correlation** (r=
 ## Bottom line for the editor
 
 The core single-cell observation (myeloid enrichment of the score) is real, survives stratification to hemorrhagic-only cells, and survives an expression-matched permutation test. However: (i) the signal is substantially driven by the innate-immune genes in the 12-gene set, (ii) the communication result needs the permutation framing, and (iii) the bulk "validation" does not hold in the largest cohort. The honest framing is a **descriptive, hypothesis-generating single-cell resource with a stratified primary analysis**, targeted at IBRO Neuroscience Reports / Brain Research / Journal of Neuroimmunology — not a mechanism paper and not BBI/J Neuroinflammation without wet-lab validation.
+
+---
+
+# SECOND ROUND — full point-by-point response (2026-12-12)
+
+A critical appraisal argued the title was contradicted by the data and demanded further computation. All seven required items were addressed. New script `24_reviewer_extra_checks.R` (computation) and `25_reviewer_extra_figures.R` (figures); all outputs in `results/stratified/` and `results/figures_submission/`.
+
+## Item 1 (core) — title contradicted by results: ACCEPTED, paper reframed
+
+The appraisal is correct. A score built from 12 genes of which 7 are canonical innate-immune/myeloid markers cannot yield a novel finding when it comes out highest in myeloid cells; the removal experiment had already shown this. The manuscript was therefore reframed from a positive mechanism claim to a **negative-control / methodological caution**:
+- Old title: "…is concentrated in myeloid cells: a stratified single-cell analysis"
+- New title: "**A pathway-derived scoring signature is dominated by its innate-immune components: reinterpreting mitoxyperilysis scoring in a murine intracerebral hemorrhage single-cell dataset**"
+- Abstract, Highlights, Results 3.2, Discussion and Conclusions all rewritten to state that the score measures innate immune activation, not mitochondrial membrane lysis. No overclaim remains.
+
+## Item 2 — wrong null hypothesis: ACCEPTED, correct null computed; result is decisive
+
+Added the missing competitive null: 1,000 expression-matched random 12-gene sets drawn **only from myeloid-highly-expressed genes** (myeloid/non-myeloid log2FC > 0.5; pool n=2,347 genes), `myeloid_high_null_distribution.csv`:
+
+- Observed HS myeloid−non-myeloid difference = **0.4375**
+- Myeloid-gene null mean = **0.5855**, SD = 0.0967 (95% of null ≈ 0.397–0.774)
+- **p = 0.9351**
+
+The observed enrichment is *smaller* than what generic myeloid-expressed genes produce. The reviewer's prediction ("null will give 0.3–0.4, so p will not be significant") is confirmed, and in fact the null is even higher than expected. The whole-transcriptome expression-matched null (mean −0.038, p=0.000999) only excludes "any gene set", not "any myeloid gene set". **Evidence order reversed** in the abstract: removal experiment (the strong test) now precedes both permutation tests, and the myeloid-gene null is named as the appropriate benchmark. New Fig. 2C visualizes this null (`Fig2C_myeloid_null.*`).
+
+## Item 3 — pseudo-replicated p<2.2e-16: ACCEPTED, removed
+
+With one animal and 9,236 cells, cell-level Wilcoxon p-values are uninformative. All three occurrences (Abstract, Highlights, Results 3.2) were deleted and replaced by effect sizes only (0.321 vs −0.116; per-cell-type means retained). Section 2.6 now explicitly de-emphasizes p-values in favour of effect sizes.
+
+## Item 4 — missing detection-rate control for the 5-gene score: ACCEPTED, computed
+
+`gene_detection_by_celltype_HS.csv` and `gene_detection_overall_HS.csv` (HS cells, % expressing and mean log expression):
+
+| gene | group | % HS cells expressing | mean log expr |
+|---|---|---|---|
+| RHOA | core_5 | 86.55 | 1.628 |
+| BAX | core_5 | 51.18 | 0.584 |
+| RICTOR | core_5 | 23.43 | 0.234 |
+| BAK1 | core_5 | 7.31 | 0.060 |
+| BID | core_5 | 4.27 | 0.039 |
+| TNFRSF1A | immune_7 | 22.31 | 0.246 |
+| MYD88 | immune_7 | 15.40 | 0.155 |
+
+Interpretation: the two well-detected core genes (RHOA, BAX) are broadly expressed across all cell types (RHOA 76–90% in every type; BAX 37–61%), whereas three core genes (BAK1, BID, RICTOR) are detected in <25% of cells, and RICTOR is actually detected *more* in OPC/endothelial cells than myeloid cells. Both competing explanations therefore have support, and neither can be excluded: the 5-gene score is dominated by two broadly expressed genes plus three weakly detected genes. **Core conclusion downgraded accordingly** — the manuscript now makes *no* claim about the cell-type distribution of the membrane-lysis program itself, stating only that the 12-gene signal is attributable to its innate-immune components. Detection heatmap saved as `FigS_detection_heatmap.*`.
+
+## Item 5 — communication CI and p-value: ACCEPTED
+
+Section 2.4 and Results 3.3 now state that p=0.0099 = 1/101 is **the minimum attainable with 100 permutations** and is reported as the design floor, not a precise probability; that the bootstrap CI (0.004800–0.004817) resamples cells from one animal and therefore reflects **cell-level precision only**, not biological uncertainty; and that with one animal per condition animal-level variance is not estimable. The result is explicitly framed as descriptive.
+
+## Item 6 — condition identity: ACCEPTED, two additional independent validations
+
+`24_reviewer_extra_checks.R` adds, beyond the original Hbb-bs check (`condition_mapping_verification.csv`):
+1. **GEO metadata order**: GSM5111158/59/60 = control/IS/HS, matching barcode suffixes 1/2/3 (`geo_catalog_verified.tsv`).
+2. **Multi-gene marker panels** (`condition_validation_panels.csv`): erythrocyte/heme genes highest in HS (Hbb-bs 0.207 vs 0.053 IS / 0.089 control; Hba-a1 0.079 vs 0.015/0.029; Alas2 0.002 vs 0.000/0.000); hypoxia genes highest in IS (Hif1a 0.717 vs 0.317 HS / 0.649 control; Ldha 0.756 vs 0.652/0.693).
+3. **Cell-type composition** (`celltype_proportion_by_condition.csv`): the three conditions are biologically distinct libraries — endothelial 16.2% in HS vs 0.1–0.2% in control/IS; microglia 23.8% in HS vs 40.1–44.9% elsewhere; Unknown 0.8% in HS vs 17.8%/16.6% elsewhere.
+Methods §2.1 and the Discussion limitation now state these, while conceding the mapping remains an inference from deposited data rather than an explicit label.
+
+## Item 7 — housekeeping: ACCEPTED
+
+Entire "Editorial notes" section (former lines 229–236, with status text, script paths and submission strategy) deleted from the manuscript. Former §3.1 "A single-cell atlas of the murine ICH brain" renamed "Cell-type composition of the condition-stratified single-cell data" to match the HS-subset content.
+
+## Novelty statement
+
+The contribution is now explicitly a **falsification + methodological caution**: a pathway score containing cell-type marker genes is shown, with matched negative controls, to report immune activation rather than the pathway. Value remains a single-dataset case report; the Discussion proposes applying the same gene-removal + myeloid-gene-null framework to other published ICH/stroke scores to convert it into a general methodological conclusion. Wet-lab validation (TLR4/Iba1 immunofluorescence) is discussed as a future step and deliberately not added now, per the author's decision.
+
+## Revised bottom line
+
+The title now matches the data. All p<2.2e-16 removed. Two new negative controls (gene removal + myeloid-gene null) plus a detection-rate control support the reframed conclusion. Communication claims are bounded by permutation design and single-animal limits. Condition identity has three independent lines of support. Suitable for IBRO Neuroscience Reports as a descriptive/methodological caution; not a mechanism paper.

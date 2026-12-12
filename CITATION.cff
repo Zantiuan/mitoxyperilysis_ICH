@@ -20,7 +20,7 @@ repository-code: "https://github.com/Zantiuan/mitoxyperilysis_ICH"
 doi: "10.5281/zenodo.25108075"
 preferred-citation:
   type: article
-  title: "A single-cell atlas of mitoxyperilysis scoring in murine intracerebral hemorrhage reveals myeloid cell enrichment and enhanced intercellular communication"
+  title: "A pathway-derived scoring signature is dominated by its innate-immune components: reinterpreting mitoxyperilysis scoring in a murine intracerebral hemorrhage single-cell dataset"
   journal: "IBRO Neuroscience Reports"
   year: 2026
   status: submitted

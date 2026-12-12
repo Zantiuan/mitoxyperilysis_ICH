@@ -1,0 +1,2 @@
+"observed_diff","myeloid_null_mean","myeloid_null_sd","myeloid_null_q25","myeloid_null_q75","myeloid_null_q95","p_value","n_permutations","myeloid_pool_size"
+0.437525236466087,0.585489179994115,0.0966682410507659,0.517151756669516,0.650977676196787,0.747204669562988,0.935064935064935,1000,2347
