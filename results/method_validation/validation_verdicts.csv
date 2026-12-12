@@ -1,0 +1,4 @@
+"case","expect","verdict","passed","observed_diff","p_random","random_null_mean","random_null_sd","p_myeloid_high","myeloid_null_mean","myeloid_null_sd","myeloid_pool_size","removal_diff","removal_wilcox_p","detail"
+"A_tautology","tautology_risk","tautology_risk",TRUE,0.7717,0.001,-0.0123,0.1143,0.958,0.8432,0.0439,547,0.6818,1.52e-26,"评分差异与髓系高表达基因零分布不可区分 (p=0.958)：任何髓系高表达基因集均可复现"
+"B_robust","robust_signal","robust_signal",TRUE,1.3109,0.001,-0.0053,0.1112,0.001,0.9287,0.0635,536,1.4323,8.58e-58,"评分差异超出髓系高表达零分布 (p=0.000999)，且剔除先天免疫基因后信号保留 (wilcox p=8.58e-58)"
+"C_noise","no_enrichment","no_enrichment",TRUE,0.0133,0.3966,-0.0055,0.1077,1,0.7789,0.0463,530,-0.1385,0.00203,"随机基因零分布不显著 (p=0.397)：评分未显示目标细胞类型富集"
